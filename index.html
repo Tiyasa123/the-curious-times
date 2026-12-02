@@ -250,50 +250,114 @@
         </article>`;
     }
 
-    function renderArticles(articles) {
-      const grouped = Object.fromEntries(CATEGORY_CONFIG.map(category => [category.key, []]));
-      articles.forEach(article => {
-        const category = categoryFor(article);
-        if (category) grouped[category.key].push(article);
-      });
+    
+function renderArticles(articles, animeRecommendation = null) {
+  const grouped = Object.fromEntries(
+    CATEGORY_CONFIG.map(category => [category.key, []])
+  );
 
-      const allStories = CATEGORY_CONFIG.flatMap(category => grouped[category.key]);
-      const lead = allStories[0];
-      if (lead) {
-        const leadCategory = categoryFor(lead);
-        document.getElementById('lead-category').textContent = leadCategory.label;
-        document.getElementById('lead-title').textContent = lead.title || 'Today's featured story';
-        document.getElementById('lead-description').textContent = lead.description || 'Open the original report to read the full story.';
-        document.getElementById('lead-meta').textContent = `${lead.source || 'Original source'}${shortDate(lead.published) ? ' · ' + shortDate(lead.published) : ''}`;
-        const leadLink = document.getElementById('lead-link');
-        if (/^https?:\/\//i.test(lead.link || '')) {
-          leadLink.href = lead.link;
-          leadLink.target = '_blank';
-          leadLink.rel = 'noopener noreferrer';
-          leadLink.textContent = 'Read the full story';
-        }
-      }
+  articles.forEach(article => {
+    const category = categoryFor(article);
 
-      const topStories = allStories.slice(0, 5);
-      document.getElementById('top-stories').innerHTML = topStories.length
-        ? topStories.map((article, index) => makeStoryCard(article, index, index === 0)).join('')
-        : '<div class="empty">No matching stories were found in the latest edition yet. Check back after the news collector runs.</div>';
-
-      CATEGORY_CONFIG.forEach(category => {
-        const items = grouped[category.key].slice(0, 6);
-        document.getElementById(`stories-${category.key}`).innerHTML = items.length
-          ? items.map((article, index) => makeStoryCard(article, index)).join('')
-          : '<div class="empty">No stories in this section in the current edition. We will show new ones when they arrive.</div>';
-      });
-
-      const brief = CATEGORY_CONFIG.map(category => ({ category, article: grouped[category.key][0] })).filter(item => item.article);
-      document.getElementById('five-things').innerHTML = brief.length
-        ? brief.map(({ category, article }) => `<li><b>${escapeHTML(category.label)}</b>${escapeHTML(article.title || 'A story to explore')}</li>`).join('')
-        : '<li><b>Coming up</b>Our five sections will appear here when the news feed is connected.</li>';
-
-      const edition = document.getElementById('edition-label');
-      edition.textContent = `${articles.length} stories collected · Daily edition`;
+    if (category) {
+      grouped[category.key].push(article);
     }
+  });
+
+  // The five selected stories, in our editorial order.
+  const allStories = CATEGORY_CONFIG.flatMap(
+    category => grouped[category.key].slice(0, 1)
+  );
+
+  // Featured story.
+  const lead = allStories[0];
+
+  if (lead) {
+    const leadCategory = categoryFor(lead);
+
+    document.getElementById('lead-category').textContent =
+      leadCategory.label;
+
+    document.getElementById('lead-title').textContent =
+      lead.title || "Today's featured story";
+
+    document.getElementById('lead-description').textContent =
+      lead.description || 'Open the original report to read the full story.';
+
+    document.getElementById('lead-meta').textContent =
+      `${lead.source || 'Original source'}${
+        shortDate(lead.published) ? ' · ' + shortDate(lead.published) : ''
+      }`;
+
+    const leadLink = document.getElementById('lead-link');
+
+    if (/^https?:\/\//i.test(lead.link || '')) {
+      leadLink.href = lead.link;
+      leadLink.target = '_blank';
+      leadLink.rel = 'noopener noreferrer';
+      leadLink.textContent = 'Read the full story';
+    }
+  }
+
+  // Five-story overview.
+  const topStories = allStories;
+
+  document.getElementById('top-stories').innerHTML = topStories.length
+    ? topStories.map((article, index) =>
+        makeStoryCard(article, index, index === 0)
+      ).join('')
+    : '<div class="empty">No matching stories were found in the latest edition yet. Check back after the news collector runs.</div>';
+
+  // One news story in each editorial section.
+  CATEGORY_CONFIG.forEach(category => {
+    const article = grouped[category.key][0];
+    const container = document.getElementById(
+      `stories-${category.key}`
+    );
+
+    container.innerHTML = article
+      ? makeStoryCard(article, 0)
+      : '<div class="empty">No stories in this section in the current edition. We will show new ones when they arrive.</div>';
+  });
+
+  // Add the separate daily anime recommendation.
+  if (animeRecommendation) {
+    const animeContainer = document.getElementById('stories-anime');
+
+    const recommendationCard = `
+      <article class="story">
+        <div class="thumb t3" aria-hidden="true"></div>
+        <div>
+          <span class="tag">Today's surprise anime pick</span>
+          <h3>${escapeHTML(animeRecommendation.title || 'Anime recommendation')}</h3>
+          <p>${escapeHTML(animeRecommendation.description || '')}</p>
+          <div class="meta">${escapeHTML(animeRecommendation.genres || '')}</div>
+          <p><strong>Why watch?</strong> ${escapeHTML(animeRecommendation.why_watch || '')}</p>
+        </div>
+      </article>`;
+
+    animeContainer.innerHTML += recommendationCard;
+  }
+
+  // Five things worth knowing today.
+  const brief = CATEGORY_CONFIG
+    .map(category => ({
+      category,
+      article: grouped[category.key][0]
+    }))
+    .filter(item => item.article);
+
+  document.getElementById('five-things').innerHTML = brief.length
+    ? brief.map(({ category, article }) =>
+        `<li><b>${escapeHTML(category.label)}</b>${escapeHTML(article.title || 'A story to explore')}</li>`
+      ).join('')
+    : '<li><b>Coming up</b>Our five sections will appear here when the news feed is connected.</li>';
+
+  // Edition information.
+  document.getElementById('edition-label').textContent =
+    `${allStories.length} featured stories · Daily edition`;
+}
+
 
     async function loadEdition() {
       try {
