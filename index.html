@@ -1,208 +1,362 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Curious Times</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=DM+Sans:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --paper:#f7f1e3; --paper2:#efe6d0; --green:#1f4d3a; --lav:#cfc3e8; --butter:#f6dc7a; --coral:#d9694a; --ink:#1d1b18; --rule:#1f4d3a;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){--paper:#1a1f1b; --paper2:#232a24; --green:#a8d5b9; --lav:#4a4268; --butter:#d9bd5a; --coral:#e8836a; --ink:#ece6d6; --rule:#a8d5b9; color-scheme:dark}
-}
-:root[data-theme="dark"]{--paper:#1a1f1b; --paper2:#232a24; --green:#a8d5b9; --lav:#4a4268; --butter:#d9bd5a; --coral:#e8836a; --ink:#ece6d6; --rule:#a8d5b9; color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*,*:before,*:after{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.55 'DM Sans',system-ui,sans-serif}
-.wrap{max-width:1080px;margin:0 auto;padding:0 1.1rem}
-h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--green);margin:0;line-height:1.05}
-.tag{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--coral)}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
-
-/* masthead */
-.top{display:flex;justify-content:space-between;gap:1rem;font-size:.8rem;padding:.7rem 0;border-bottom:1px solid var(--rule)}
-.mast{text-align:center;padding:1.2rem 0 .6rem}
-.mast h1{font-size:clamp(2.6rem,9vw,5.4rem);font-weight:800;letter-spacing:-.02em}
-.mast p{margin:.2rem 0 0;font-family:'Caveat',cursive;font-size:1.4rem;color:var(--coral)}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem 1.3rem;padding:.7rem 0;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);font-weight:500}
-nav a{text-decoration:none;padding:.15rem 0}
-nav a[aria-current]{color:var(--coral);border-bottom:2px solid var(--coral)}
-nav a:hover{color:var(--coral)}
-
-/* lead */
-.lead{display:grid;grid-template-columns:1.25fr 1fr;gap:2rem;padding:2rem 0;border-bottom:1px solid var(--rule)}
-.art{position:relative;min-height:340px;background:var(--lav);border-radius:60% 40% 55% 45%/50% 55% 45% 50%;overflow:hidden}
-.art i{position:absolute;display:block;border-radius:50%}
-.art .sun{width:46%;aspect-ratio:1;background:var(--butter);top:12%;right:12%}
-.art .hill{width:120%;height:55%;background:var(--green);left:-10%;bottom:-22%;border-radius:50% 50% 0 0}
-.art .hill2{width:80%;height:40%;background:var(--coral);left:30%;bottom:-18%;border-radius:50% 50% 0 0}
-.art .dot{width:14px;height:14px;background:var(--paper);top:30%;left:22%}
-.art .dot.b{top:22%;left:40%;width:8px;height:8px}
-.art .note{position:absolute;left:1rem;bottom:1rem;font:600 1.15rem 'Caveat',cursive;color:var(--paper);transform:rotate(-4deg);z-index:2}
-.lead h2{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;margin:.5rem 0 .8rem}
-.lead p.intro{font-family:'Fraunces',Georgia,serif;font-size:1.2rem;line-height:1.45;margin:0 0 1rem}
-.meta{font-size:.82rem;opacity:.75;margin-bottom:1.1rem}
-.btn{display:inline-block;background:var(--green);color:var(--paper);padding:.7rem 1.3rem;border-radius:999px;text-decoration:none;font-weight:700;border:0;font-size:1rem;cursor:pointer}
-:root:not([data-theme="light"]) .btn{}
-.btn:hover{background:var(--coral)}
-
-/* grid */
-.cols{display:grid;grid-template-columns:2fr 1fr;gap:2rem;padding:2rem 0}
-.stories{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 1.6rem}
-.story h3{font-size:1.45rem;margin:.3rem 0 .4rem}
-.story p{margin:0;font-size:.95rem}
-.story.wide{grid-column:1/-1;display:grid;grid-template-columns:140px 1fr;gap:1.2rem;align-items:center;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:1.2rem 0}
-.story.wide h3{font-size:1.9rem;font-style:italic;font-weight:500}
-.thumb{height:130px;border-radius:12px;position:relative;overflow:hidden;margin-bottom:.4rem}
-.t1{background:var(--butter)}
-.t1:after{content:"";position:absolute;inset:25% 20%;border:4px solid var(--green);border-radius:50%;box-shadow:18px 12px 0 -2px var(--coral)}
-.t2{background:var(--paper2);background-image:repeating-linear-gradient(45deg,var(--lav) 0 10px,transparent 10px 22px)}
-.t3{background:var(--coral);border-radius:80px 12px 80px 12px}
-.t4{background:var(--green);border-radius:50%;width:130px}
-.t4:after{content:"";position:absolute;inset:30%;background:var(--butter);border-radius:50% 0 50% 0}
-aside{border-left:1px solid var(--rule);padding-left:1.6rem}
-.five h2{font-size:1.7rem;margin-bottom:.6rem}
-.five ol{margin:0;padding:0;list-style:none;counter-reset:n}
-.five li{counter-increment:n;padding:.7rem 0;border-top:1px dotted var(--rule);font-size:.95rem}
-.five li:before{content:counter(n);font:800 1.4rem 'Fraunces',serif;color:var(--coral);margin-right:.5rem}
-.five li b{display:block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
-
-/* extras */
-.extras{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:0 0 2.5rem}
-.box{padding:1.2rem;border-radius:18px 4px 18px 4px;min-height:220px}
-.fact{background:var(--butter);color:#1d1b18;transform:rotate(-1deg)}
-.fact h3,.puz h3,.comic h3{color:inherit;font-size:1.3rem;margin-bottom:.5rem}
-.fact .hand{font:600 1.3rem/1.2 'Caveat',cursive}
-.quiz{background:var(--paper2);border:2px solid var(--green)}
-.quiz h3{font-size:1.2rem;margin-bottom:.6rem}
-.opt{display:block;width:100%;text-align:left;margin:.3rem 0;padding:.5rem .7rem;border:1.5px solid var(--green);border-radius:10px;background:transparent;color:var(--ink);font:inherit;cursor:pointer}
-.opt:hover{background:var(--lav)}
-.opt.right{background:var(--green);color:var(--paper)}
-.opt.wrong{background:var(--coral);color:#fff;border-color:var(--coral)}
-.fb{font-size:.85rem;margin-top:.5rem;min-height:2.4em}
-.puz{background:var(--lav);color:#1d1b18;font-family:'DM Sans',sans-serif}
-:root:not([data-theme="light"]) .puz{}
-.cw{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:.6rem 0;max-width:170px}
-.cw span{aspect-ratio:1;background:#f7f1e3;display:grid;place-items:center;font:700 .7rem monospace;color:#1f4d3a}
-.cw span.k{background:#1d1b18}
-.comic{background:var(--coral);color:#1d1b18}
-.comic .panels{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:.5rem}
-.comic .panels div{background:#f7f1e3;border:2px solid #1d1b18;aspect-ratio:1;padding:.35rem;font:600 .95rem/1.05 'Caveat',cursive}
-footer{border-top:3px double var(--rule);padding:1.2rem 0 2rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
-
-@media(max-width:860px){
-  .lead,.cols{grid-template-columns:1fr}
-  aside{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:1.4rem}
-  .extras{grid-template-columns:1fr 1fr}
-  .art{min-height:260px}
-}
-@media(max-width:520px){
-  .stories,.extras{grid-template-columns:1fr}
-  .story.wide{grid-template-columns:1fr}
-  .top{flex-direction:column;gap:.1rem;text-align:center}
-}
-@media (prefers-reduced-motion:no-preference){
-  .mast h1{animation:in .9s cubic-bezier(.2,.8,.2,1) both}
-  @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f1e3">
+  <meta name="description" content="The Curious Times — a little more curious every day. A visual daily magazine about business, health, anime, science, and AI.">
+  <title>The Curious Times — A little more curious every day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=DM+Sans:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper:#f7f1e3; --paper2:#efe6d0; --green:#1f4d3a; --lav:#cfc3e8;
+      --butter:#f6dc7a; --coral:#d9694a; --ink:#1d1b18; --rule:#1f4d3a;
+      color-scheme:light;
+    }
+    :root[data-theme="dark"] {
+      --paper:#1a1f1b; --paper2:#232a24; --green:#a8d5b9; --lav:#4a4268;
+      --butter:#d9bd5a; --coral:#e8836a; --ink:#ece6d6; --rule:#a8d5b9;
+      color-scheme:dark;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:1rem}
+    body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.55 'DM Sans',system-ui,sans-serif}
+    .wrap{max-width:1080px;margin:0 auto;padding:0 1.1rem}
+    h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--green);margin:0;line-height:1.08}
+    p{margin-top:0}
+    a{color:inherit}
+    button{font:inherit}
+    :focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+    .tag{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--coral)}
+    .top{display:flex;justify-content:space-between;gap:1rem;font-size:.8rem;padding:.7rem 0;border-bottom:1px solid var(--rule)}
+    .mast{text-align:center;padding:1.2rem 0 .8rem}
+    .mast h1{font-size:clamp(2.6rem,9vw,5.4rem);font-weight:800;letter-spacing:-.035em}
+    .mast p{margin:.2rem 0 0;font:600 1.4rem 'Caveat',cursive;color:var(--coral)}
+    nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem 1.2rem;padding:.8rem 0;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);font-weight:500}
+    nav a{text-decoration:none;padding:.15rem 0}
+    nav a:hover{color:var(--coral)}
+    .lead{display:grid;grid-template-columns:1.15fr 1fr;gap:2rem;padding:2rem 0;border-bottom:1px solid var(--rule);align-items:center}
+    .art{position:relative;min-height:330px;background:var(--lav);border-radius:60% 40% 55% 45%/50% 55% 45% 50%;overflow:hidden}
+    .art i{position:absolute;display:block;border-radius:50%}
+    .art .sun{width:46%;aspect-ratio:1;background:var(--butter);top:12%;right:12%}
+    .art .hill{width:120%;height:55%;background:var(--green);left:-10%;bottom:-22%;border-radius:50% 50% 0 0}
+    .art .hill2{width:80%;height:40%;background:var(--coral);left:30%;bottom:-18%;border-radius:50% 50% 0 0}
+    .art .dot{width:14px;height:14px;background:var(--paper);top:30%;left:22%}
+    .art .dot.b{top:22%;left:40%;width:8px;height:8px}
+    .art .note{position:absolute;left:1rem;bottom:1rem;font:600 1.15rem 'Caveat',cursive;color:var(--paper);transform:rotate(-4deg);z-index:2}
+    .lead h2{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;margin:.5rem 0 .8rem}
+    .lead .intro{font:1.2rem/1.45 'Fraunces',Georgia,serif;margin:0 0 1rem}
+    .meta{font-size:.82rem;opacity:.75;margin-bottom:1.1rem}
+    .btn{display:inline-block;background:var(--green);color:var(--paper);padding:.7rem 1.3rem;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer}
+    .btn:hover{background:var(--coral)}
+    .home-grid{display:grid;grid-template-columns:2fr 1fr;gap:2rem;padding:2rem 0}
+    .stories{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+    .story{min-width:0}
+    .story h3{font-size:1.35rem;margin:.3rem 0 .4rem}
+    .story p{margin:0;font-size:.93rem}
+    .story.wide{grid-column:1/-1;display:grid;grid-template-columns:140px 1fr;gap:1.2rem;align-items:center;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:1.2rem 0}
+    .story.wide h3{font-size:1.8rem;font-style:italic;font-weight:500}
+    .story a{text-decoration:none}
+    .story a:hover h3{text-decoration:underline;text-decoration-color:var(--coral);text-underline-offset:4px}
+    .thumb{height:125px;border-radius:12px;position:relative;overflow:hidden;margin-bottom:.45rem;background:var(--butter)}
+    .thumb::after{content:"";position:absolute;inset:24% 20%;border:4px solid var(--green);border-radius:50%;box-shadow:18px 12px 0 -2px var(--coral)}
+    .thumb.t2{background:var(--paper2);background-image:repeating-linear-gradient(45deg,var(--lav) 0 10px,transparent 10px 22px)}
+    .thumb.t2::after{border-radius:12px;transform:rotate(25deg)}
+    .thumb.t3{background:var(--coral);border-radius:80px 12px 80px 12px}
+    .thumb.t3::after{border-color:var(--paper);border-radius:50% 0 50% 0}
+    .thumb.t4{background:var(--green);border-radius:50%;width:125px}
+    .thumb.t4::after{inset:30%;background:var(--butter);border:0;border-radius:50% 0 50% 0}
+    .thumb.t5{background:var(--lav)}
+    .thumb.t5::after{border-radius:12px 50% 12px 50%;transform:rotate(-18deg)}
+    aside{border-left:1px solid var(--rule);padding-left:1.5rem}
+    .five h2{font-size:1.65rem;margin-bottom:.6rem}
+    .five ol{margin:0;padding:0;list-style:none;counter-reset:brief}
+    .five li{counter-increment:brief;padding:.7rem 0;border-top:1px dotted var(--rule);font-size:.92rem}
+    .five li::before{content:counter(brief);font:800 1.35rem 'Fraunces',serif;color:var(--coral);margin-right:.5rem}
+    .five li b{display:block;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+    .section{padding:1.7rem 0 2rem;border-top:1px solid var(--rule);scroll-margin-top:1rem}
+    .section-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:1rem}
+    .section-head h2{font-size:clamp(1.8rem,4vw,2.5rem)}
+    .section-head span{font:600 1.1rem 'Caveat',cursive;color:var(--coral)}
+    .section-stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}
+    .empty{grid-column:1/-1;padding:1rem;background:var(--paper2);border-radius:12px;font-size:.92rem}
+    .play-intro{font:1.15rem 'Fraunces',serif;max-width:650px;margin:.3rem 0 1.2rem}
+    .extras{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;padding:0 0 2.5rem}
+    .box{padding:1.2rem;border-radius:18px 4px 18px 4px;min-height:215px}
+    .fact{background:var(--butter);color:#1d1b18;transform:rotate(-1deg)}
+    .fact h3,.puzzle h3{color:inherit;font-size:1.3rem;margin-bottom:.6rem}
+    .fact .hand{font:600 1.35rem/1.2 'Caveat',cursive}
+    .quiz{background:var(--paper2);border:2px solid var(--green)}
+    .quiz h3{font-size:1.25rem;margin:.35rem 0 .7rem}
+    .opt{display:block;width:100%;text-align:left;margin:.35rem 0;padding:.55rem .7rem;border:1.5px solid var(--green);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer}
+    .opt:hover:not(:disabled){background:var(--lav)}
+    .opt:disabled{cursor:default;opacity:1}
+    .opt.right{background:var(--green);color:var(--paper)}
+    .opt.wrong{background:var(--coral);color:#fff;border-color:var(--coral)}
+    .feedback{font-size:.85rem;margin:.6rem 0;min-height:2.5em}
+    .next-question{border:0;background:var(--green);color:var(--paper);padding:.5rem .85rem;border-radius:999px;cursor:pointer;font-weight:700}
+    .puzzle{background:var(--lav);color:#1d1b18}
+    .puzzle p{font-size:.95rem}
+    .puzzle .riddle{font:600 1.25rem/1.25 'Caveat',cursive}
+    footer{border-top:3px double var(--rule);padding:1.2rem 0 2rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+    .status{font-size:.85rem;opacity:.75;margin:.5rem 0 0}
+    @media(max-width:860px){.lead,.home-grid{grid-template-columns:1fr}aside{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:1.3rem}.section-stories{grid-template-columns:repeat(2,minmax(0,1fr))}.art{min-height:260px}}
+    @media(max-width:560px){.top{flex-direction:column;gap:.1rem;text-align:center}.stories,.section-stories,.extras{grid-template-columns:1fr}.story.wide{grid-template-columns:1fr}.thumb.t4{width:100%;border-radius:12px}.section-head{align-items:flex-start;flex-direction:column;gap:.2rem}}
+    @media(prefers-reduced-motion:no-preference){.mast h1{animation:arrive .8s cubic-bezier(.2,.8,.2,1) both}@keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}}
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="top"><span>Wednesday, 2 December 2026</span><span>Edition No. 1 · Sample issue</span></div>
-  <header class="mast">
-    <h1>The Curious Times</h1>
-    <p>A little more curious every day.</p>
-  </header>
-  <nav aria-label="Sections">
-    <a href="#" aria-current="page">Home</a><a href="#world">World</a><a href="#tech">Technology</a><a href="#biz">Business</a><a href="#sci">Science</a><a href="#health">Health</a><a href="#anime">Anime</a><a href="#money">Money</a><a href="#play">Play</a>
-  </nav>
+  <div class="wrap">
+    <div class="top"><span id="edition-date">Your daily dose of curiosity</span><span id="edition-label">The daily edition · Free to read</span></div>
+    <header class="mast">
+      <h1>The Curious Times</h1>
+      <p>A little more curious every day.</p>
+    </header>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#business">Business &amp; Startups</a>
+      <a href="#health">Health</a>
+      <a href="#anime">Anime</a>
+      <a href="#science">Science</a>
+      <a href="#ai">AI &amp; Automation</a>
+      <a href="#play">Quiz Playground</a>
+    </nav>
 
-  <section class="lead" aria-label="Lead story">
-    <div class="art" role="img" aria-label="Illustration of a sun over green and coral hills">
-      <i class="sun"></i><i class="hill"></i><i class="hill2"></i><i class="dot"></i><i class="dot b"></i>
-      <span class="note">the sky keeps secrets</span>
-    </div>
-    <div>
-      <span class="tag">Science</span>
-      <h2>Why the sky turns green before a storm</h2>
-      <p class="intro">Farmers have long trusted the odd green tint as a warning. Scientists are still untangling how light, water and dust conspire to paint it.</p>
-      <div class="meta">6 min read · Staff report · 2 December 2026</div>
-      <a class="btn" href="#sci">Read the story</a>
-    </div>
-  </section>
+    <main id="home">
+      <section class="lead" aria-label="Featured story">
+        <div class="art" role="img" aria-label="A playful illustration of a sun above rolling green and coral hills">
+          <i class="sun"></i><i class="hill"></i><i class="hill2"></i><i class="dot"></i><i class="dot b"></i>
+          <span class="note">the world is full of little wonders</span>
+        </div>
+        <div>
+          <span class="tag" id="lead-category">TODAY'S PICK</span>
+          <h2 id="lead-title">A little curiosity goes a long way.</h2>
+          <p class="intro" id="lead-description">We're gathering today's stories from the worlds of business, health, anime, science, and AI. Your next interesting read is just around the corner.</p>
+          <div class="meta" id="lead-meta">A daily collection of things worth knowing.</div>
+          <a class="btn" id="lead-link" href="#latest-stories">Explore today's stories</a>
+        </div>
+      </section>
 
-  <div class="cols">
-    <div class="stories">
-      <article class="story wide">
-        <div class="thumb t1"></div>
-        <div><span class="tag">Technology</span><h3>The quiet return of the paper map</h3><p>Navigation apps do the work. So why are sales of folded maps climbing again?</p></div>
-      </article>
-      <article class="story"><div class="thumb t2"></div><span class="tag">World</span><h3>A village that swapped clocks for tides</h3><p>On a remote island, the day starts when the water leaves.</p></article>
-      <article class="story"><div class="thumb t3"></div><span class="tag">Health</span><h3>What your sleep schedule says about your week</h3><p>Researchers followed 400 sleepers. Weekends told the real story.</p></article>
-      <article class="story"><div class="thumb t4"></div><span class="tag">Anime</span><h3>How hand-drawn rain became a genre of its own</h3><p>Animators explain the craft behind a thousand falling lines.</p></article>
-      <article class="story"><div class="thumb t1" style="background:var(--lav)"></div><span class="tag">Money</span><h3>The lunch budget that paid for a degree</h3><p>Small habits, compounding quietly, for twelve years.</p></article>
-    </div>
-    <aside class="five">
-      <h2>Five things worth knowing today</h2>
-      <ol>
-        <li><b>World</b>Two neighbouring cities agreed to share a single flood-warning system.</li>
-        <li><b>Technology</b>A new battery design charges in the time it takes to boil an egg.</li>
-        <li><b>Business</b>Independent bookshops report their busiest December in a decade.</li>
-        <li><b>Science</b>Astronomers spotted a comet that will be visible without a telescope.</li>
-        <li><b>Health</b>A short daily walk is linked to better mood in a large new review.</li>
-      </ol>
-    </aside>
+      <div class="home-grid" id="latest-stories">
+        <div class="stories" id="top-stories">
+          <div class="empty">Today's stories will appear here when the news feed is connected.</div>
+        </div>
+        <aside class="five">
+          <h2>Five things worth knowing today</h2>
+          <ol id="five-things">
+            <li><b>Coming up</b>One interesting story from each of our five sections.</li>
+          </ol>
+        </aside>
+      </div>
+
+      <section class="section" id="business">
+        <div class="section-head"><h2>Business &amp; Startups</h2><span>Ideas, people &amp; possibilities</span></div>
+        <div class="section-stories" id="stories-business"><div class="empty">Business stories will appear here.</div></div>
+      </section>
+      <section class="section" id="health">
+        <div class="section-head"><h2>Health</h2><span>Our bodies, minds &amp; wellbeing</span></div>
+        <div class="section-stories" id="stories-health"><div class="empty">Health stories will appear here.</div></div>
+      </section>
+      <section class="section" id="anime">
+        <div class="section-head"><h2>Anime</h2><span>Stories from the worlds we love</span></div>
+        <div class="section-stories" id="stories-anime"><div class="empty">Anime stories will appear here.</div></div>
+      </section>
+      <section class="section" id="science">
+        <div class="section-head"><h2>Science</h2><span>Small questions, big discoveries</span></div>
+        <div class="section-stories" id="stories-science"><div class="empty">Science stories will appear here.</div></div>
+      </section>
+      <section class="section" id="ai">
+        <div class="section-head"><h2>AI &amp; Automation</h2><span>What's changing, and what it means</span></div>
+        <div class="section-stories" id="stories-ai"><div class="empty">AI and automation stories will appear here.</div></div>
+      </section>
+
+      <section class="section" id="play" aria-label="Quiz Playground">
+        <div class="section-head"><h2>Quiz Playground</h2><span>A tiny break for your brain</span></div>
+        <p class="play-intro">A rotating corner for curious minds. Test what you know, solve a riddle, and leave with one new fact.</p>
+        <div class="extras">
+          <div class="box fact">
+            <h3>Today's curious fact</h3>
+            <p class="hand">A day on Venus is longer than its year. It takes Venus longer to rotate once than to orbit the Sun.</p>
+          </div>
+          <div class="box quiz">
+            <span class="tag">Quick quiz · <span id="quiz-count">1</span>/3</span>
+            <h3 id="quiz-question">Which planet has the shortest day?</h3>
+            <div id="quiz-options">
+              <button class="opt" type="button" data-answer="false">Mars</button>
+              <button class="opt" type="button" data-answer="true">Jupiter</button>
+              <button class="opt" type="button" data-answer="false">Venus</button>
+            </div>
+            <p class="feedback" id="quiz-feedback" aria-live="polite">Choose an answer to reveal the explanation.</p>
+            <button class="next-question" id="next-question" type="button" hidden>Next question</button>
+          </div>
+          <div class="box puzzle">
+            <h3>Pause &amp; ponder</h3>
+            <p class="riddle">I have cities, but no houses. I have mountains, but no trees. I have water, but no fish. What am I?</p>
+            <details><summary>Reveal the answer</summary><p>A map!</p></details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>© <span id="year"></span> The Curious Times</span><span>Stay curious. See you in the next edition.</span></footer>
   </div>
 
-  <section class="extras" id="play" aria-label="Today in Play">
-    <div class="box fact">
-      <h3>Today’s curious fact</h3>
-      <p class="hand">Honey never spoils. Jars found in ancient tombs were still safe to eat.</p>
-    </div>
-    <div class="box quiz">
-      <h3>Quick quiz: which planet has the shortest day?</h3>
-      <div id="opts">
-        <button class="opt" data-a="0">Mars</button>
-        <button class="opt" data-a="1">Jupiter</button>
-        <button class="opt" data-a="0">Venus</button>
-      </div>
-      <div class="fb" id="fb" aria-live="polite"></div>
-    </div>
-    <div class="box puz">
-      <h3>Today’s puzzle</h3>
-      <div class="cw" aria-hidden="true">
-        <span>M</span><span>O</span><span>O</span><span>N</span><span class="k"></span>
-        <span class="k"></span><span></span><span class="k"></span><span></span><span class="k"></span>
-        <span>S</span><span>T</span><span>A</span><span>R</span><span></span>
-      </div>
-      <p style="margin:0;font-size:.9rem">Mini crossword. Four clues, five minutes.</p>
-    </div>
-    <div class="box comic">
-      <h3>Little discovery</h3>
-      <div class="panels"><div>Octopus has three hearts.</div><div>Two for the gills!</div><div>One for the rest.</div><div>Busy chest.</div></div>
-    </div>
-  </section>
+  <script>
+    // The page reads the articles collected by fetch_news.py into articles.json.
+    const CATEGORY_CONFIG = [
+      { key: 'business', label: 'Business & Startups', aliases: ['business & startups', 'business', 'startups'] },
+      { key: 'health', label: 'Health', aliases: ['health', 'health & wellness', 'wellness'] },
+      { key: 'anime', label: 'Anime', aliases: ['anime', 'animation'] },
+      { key: 'science', label: 'Science', aliases: ['science', 'science & discoveries', 'research'] },
+      { key: 'ai', label: 'AI & Automation', aliases: ['ai & automation', 'technology & ai', 'technology', 'artificial intelligence', 'ai', 'automation'] }
+    ];
 
-  <footer><span>© 2026 The Curious Times. Sample content for design review.</span><span>Next edition tomorrow morning.</span></footer>
-</div>
-<script>
-(function(){
-  var fb=document.getElementById('fb'),btns=document.querySelectorAll('.opt'),done=false;
-  btns.forEach(function(b){b.addEventListener('click',function(){
-    if(done)return; done=true;
-    var ok=b.dataset.a==='1';
-    b.classList.add(ok?'right':'wrong');
-    btns.forEach(function(x){if(x.dataset.a==='1')x.classList.add('right')});
-    fb.textContent=ok?'Correct. Jupiter spins once in about 10 hours.':'Not quite. Jupiter spins once in about 10 hours.';
-  })});
-})();
-</script>
+    const escapeHTML = (value = '') => String(value).replace(/[&<>"']/g, char => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    })[char]);
+
+    function categoryFor(article) {
+      const raw = String(article.category || '').trim().toLowerCase();
+      return CATEGORY_CONFIG.find(category => category.aliases.includes(raw)) || null;
+    }
+
+    function shortDate(value) {
+      if (!value) return '';
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) return '';
+      return date.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+    }
+
+    function makeStoryCard(article, index, wide = false) {
+      const category = categoryFor(article);
+      const title = escapeHTML(article.title || 'Untitled story');
+      const description = escapeHTML(article.description || 'Open the original report to read more.');
+      const source = escapeHTML(article.source || 'Original source');
+      const date = shortDate(article.published);
+      const link = /^https?:\/\//i.test(article.link || '') ? article.link : '#';
+      const safeLink = escapeHTML(link);
+      const thumbClass = `t${(index % 5) + 1}`;
+      return `
+        <article class="story${wide ? ' wide' : ''}">
+          <div class="thumb ${thumbClass}" aria-hidden="true"></div>
+          <div>
+            <span class="tag">${escapeHTML(category ? category.label : article.category || 'The Curious Times')}</span>
+            <h3><a href="${safeLink}" target="_blank" rel="noopener noreferrer">${title}</a></h3>
+            <p>${description}</p>
+            <div class="meta">${source}${date ? ' · ' + date : ''}</div>
+          </div>
+        </article>`;
+    }
+
+    function renderArticles(articles) {
+      const grouped = Object.fromEntries(CATEGORY_CONFIG.map(category => [category.key, []]));
+      articles.forEach(article => {
+        const category = categoryFor(article);
+        if (category) grouped[category.key].push(article);
+      });
+
+      const allStories = CATEGORY_CONFIG.flatMap(category => grouped[category.key]);
+      const lead = allStories[0];
+      if (lead) {
+        const leadCategory = categoryFor(lead);
+        document.getElementById('lead-category').textContent = leadCategory.label;
+        document.getElementById('lead-title').textContent = lead.title || 'Today's featured story';
+        document.getElementById('lead-description').textContent = lead.description || 'Open the original report to read the full story.';
+        document.getElementById('lead-meta').textContent = `${lead.source || 'Original source'}${shortDate(lead.published) ? ' · ' + shortDate(lead.published) : ''}`;
+        const leadLink = document.getElementById('lead-link');
+        if (/^https?:\/\//i.test(lead.link || '')) {
+          leadLink.href = lead.link;
+          leadLink.target = '_blank';
+          leadLink.rel = 'noopener noreferrer';
+          leadLink.textContent = 'Read the full story';
+        }
+      }
+
+      const topStories = allStories.slice(0, 5);
+      document.getElementById('top-stories').innerHTML = topStories.length
+        ? topStories.map((article, index) => makeStoryCard(article, index, index === 0)).join('')
+        : '<div class="empty">No matching stories were found in the latest edition yet. Check back after the news collector runs.</div>';
+
+      CATEGORY_CONFIG.forEach(category => {
+        const items = grouped[category.key].slice(0, 6);
+        document.getElementById(`stories-${category.key}`).innerHTML = items.length
+          ? items.map((article, index) => makeStoryCard(article, index)).join('')
+          : '<div class="empty">No stories in this section in the current edition. We will show new ones when they arrive.</div>';
+      });
+
+      const brief = CATEGORY_CONFIG.map(category => ({ category, article: grouped[category.key][0] })).filter(item => item.article);
+      document.getElementById('five-things').innerHTML = brief.length
+        ? brief.map(({ category, article }) => `<li><b>${escapeHTML(category.label)}</b>${escapeHTML(article.title || 'A story to explore')}</li>`).join('')
+        : '<li><b>Coming up</b>Our five sections will appear here when the news feed is connected.</li>';
+
+      const edition = document.getElementById('edition-label');
+      edition.textContent = `${articles.length} stories collected · Daily edition`;
+    }
+
+    async function loadEdition() {
+      try {
+        const response = await fetch(`articles.json?updated=${Date.now()}`, { cache: 'no-store' });
+        if (!response.ok) throw new Error(`Could not load articles.json (${response.status})`);
+        const data = await response.json();
+        const articles = Array.isArray(data) ? data : (data.articles || []);
+        renderArticles(articles);
+      } catch (error) {
+        console.info('News feed is not connected yet:', error.message);
+        document.getElementById('edition-label').textContent = 'News feed connection pending';
+      }
+    }
+
+    const quizQuestions = [
+      { question: 'Which planet has the shortest day?', options: ['Mars', 'Jupiter', 'Venus'], answer: 1, explanation: 'Jupiter completes one rotation in roughly 10 hours.' },
+      { question: 'What is the study of fungi called?', options: ['Botany', 'Mycology', 'Geology'], answer: 1, explanation: 'Mycology is the branch of biology devoted to fungi.' },
+      { question: 'Which animal has three hearts?', options: ['Octopus', 'Dolphin', 'Penguin'], answer: 0, explanation: 'An octopus has two hearts that pump blood to the gills and one that pumps it to the rest of the body.' }
+    ];
+    let currentQuestion = 0;
+    let questionAnswered = false;
+
+    function showQuestion() {
+      const item = quizQuestions[currentQuestion];
+      questionAnswered = false;
+      document.getElementById('quiz-count').textContent = currentQuestion + 1;
+      document.getElementById('quiz-question').textContent = item.question;
+      document.getElementById('quiz-feedback').textContent = 'Choose an answer to reveal the explanation.';
+      document.getElementById('next-question').hidden = true;
+      document.getElementById('quiz-options').innerHTML = item.options.map((option, index) =>
+        `<button class="opt" type="button" data-index="${index}">${escapeHTML(option)}</button>`
+      ).join('');
+      document.querySelectorAll('#quiz-options .opt').forEach(button => {
+        button.addEventListener('click', () => answerQuestion(Number(button.dataset.index)));
+      });
+    }
+
+    function answerQuestion(selected) {
+      if (questionAnswered) return;
+      questionAnswered = true;
+      const item = quizQuestions[currentQuestion];
+      document.querySelectorAll('#quiz-options .opt').forEach((button, index) => {
+        button.disabled = true;
+        if (index === item.answer) button.classList.add('right');
+        else if (index === selected) button.classList.add('wrong');
+      });
+      const correct = selected === item.answer;
+      document.getElementById('quiz-feedback').textContent = `${correct ? 'Correct!' : 'Not quite.'} ${item.explanation}`;
+      document.getElementById('next-question').hidden = false;
+      document.getElementById('next-question').textContent = currentQuestion === quizQuestions.length - 1 ? 'Start again' : 'Next question';
+    }
+
+    document.getElementById('next-question').addEventListener('click', () => {
+      currentQuestion = (currentQuestion + 1) % quizQuestions.length;
+      showQuestion();
+    });
+
+    document.getElementById('edition-date').textContent = new Date().toLocaleDateString('en-IN', {
+      weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+    showQuestion();
+    loadEdition();
+  </script>
 </body>
 </html>
