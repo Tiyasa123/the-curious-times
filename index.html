@@ -359,18 +359,38 @@ function renderArticles(articles, animeRecommendation = null) {
 }
 
 
-    async function loadEdition() {
-      try {
-        const response = await fetch(`articles.json?updated=${Date.now()}`, { cache: 'no-store' });
-        if (!response.ok) throw new Error(`Could not load articles.json (${response.status})`);
-        const data = await response.json();
-        const articles = Array.isArray(data) ? data : (data.articles || []);
-        renderArticles(articles);
-      } catch (error) {
-        console.info('News feed is not connected yet:', error.message);
-        document.getElementById('edition-label').textContent = 'News feed connection pending';
-      }
+    
+async function loadEdition() {
+  try {
+    const response = await fetch(
+      `articles.json?updated=${Date.now()}`,
+      { cache: 'no-store' }
+    );
+
+    if (!response.ok) {
+      throw new Error(`Could not load articles.json (${response.status})`);
     }
+
+    const data = await response.json();
+
+    const articles = Array.isArray(data)
+      ? data
+      : (data.articles || []);
+
+    const animeRecommendation = Array.isArray(data)
+      ? null
+      : data.anime_recommendation || null;
+
+    renderArticles(articles, animeRecommendation);
+
+  } catch (error) {
+    console.info('News feed is not connected yet:', error.message);
+
+    document.getElementById('edition-label').textContent =
+      'News feed connection pending';
+  }
+}
+
 
     const quizQuestions = [
       { question: 'Which planet has the shortest day?', options: ['Mars', 'Jupiter', 'Venus'], answer: 1, explanation: 'Jupiter completes one rotation in roughly 10 hours.' },
