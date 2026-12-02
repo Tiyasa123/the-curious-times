@@ -3,130 +3,271 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Curious Times</title>
+
 <style>
+:root {
+  --paper: #f7f5ef;
+  --card: #fffefa;
+  --ink: #34483d;
+  --muted: #849187;
+  --sage: #e7eee7;
+  --lavender: #eeebf5;
+  --yellow: #f5edda;
+  --pink: #f5e9e5;
+}
+
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
-  background: #f4f2ed;
-  color: #34463d;
+  background: var(--paper);
+  color: var(--ink);
   font-family: Georgia, serif;
 }
+
 header {
   text-align: center;
-  padding: 24px 15px 15px;
-  border-bottom: 1px solid #deded4;
+  padding: 28px 15px 22px;
+  border-bottom: 1px solid #e4e1d8;
 }
-header small {
-  letter-spacing: 3px;
-  font: 11px Arial, sans-serif;
-  color: #829286;
+
+header small, .eyebrow, .meta, footer {
+  font-family: Arial, sans-serif;
+  letter-spacing: 2px;
+  font-size: 10px;
+  color: var(--muted);
 }
+
 header h1 {
-  font-size: clamp(30px, 7vw, 52px);
-  margin: 12px 0 5px;
+  font-size: clamp(29px, 7vw, 49px);
+  margin: 13px 0 7px;
   letter-spacing: -2px;
 }
+
 header p {
-  font: 11px Arial, sans-serif;
+  font: 10px Arial, sans-serif;
   letter-spacing: 2px;
+  color: var(--muted);
 }
+
 main {
-  max-width: 680px;
-  margin: 35px auto;
-  padding: 0 18px;
+  max-width: 760px;
+  margin: 30px auto;
+  padding: 0 16px;
 }
+
+.progress-area {
+  display: flex;
+  justify-content: space-between;
+  font: 11px Arial, sans-serif;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.progress {
+  height: 3px;
+  background: #e4e4dc;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 16.66%;
+  background: #82998a;
+  transition: width .3s ease;
+}
+
 .page {
   display: none;
-  background: #fffefa;
+  background: var(--card);
   border-radius: 18px;
-  padding: clamp(24px, 6vw, 48px);
-  min-height: 440px;
-  box-shadow: 0 8px 35px #34463d12;
+  padding: clamp(23px, 6vw, 52px);
+  min-height: 510px;
+  box-shadow: 0 8px 35px #34483d0b;
   animation: appear .3s ease;
 }
+
 .page.active { display: block; }
+
 @keyframes appear {
   from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: translateY(0); }
 }
-.tag {
-  font: bold 10px Arial, sans-serif;
-  letter-spacing: 2px;
-  color: #829286;
+
+.eyebrow {
+  font-weight: bold;
+  text-transform: uppercase;
 }
+
 h2 {
-  font-size: clamp(32px, 7vw, 49px);
+  font-size: clamp(34px, 7vw, 52px);
   line-height: 1.08;
-  margin: 20px 0;
-  letter-spacing: -1.5px;
+  letter-spacing: -1.8px;
+  margin: 22px 0;
 }
+
 h3 {
   font-size: 25px;
   line-height: 1.25;
+  margin-bottom: 12px;
 }
+
 p {
+  color: #6c796f;
   font-size: 16px;
   line-height: 1.8;
-  color: #68746b;
 }
+
 .art {
-  min-height: 150px;
-  border-radius: 14px;
-  background: #e8eee8;
+  min-height: 190px;
+  border-radius: 15px;
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 75px;
+  font-size: 88px;
   margin: 25px 0;
+  position: relative;
+  overflow: hidden;
 }
-.note {
-  background: #edf1eb;
-  border-radius: 12px;
-  padding: 18px;
-  margin-top: 25px;
-  font: 14px/1.7 Arial, sans-serif;
+
+.art span {
+  display: block;
+  animation: float 4s ease-in-out infinite;
 }
-.note strong { display: block; margin-bottom: 5px; }
+
+@keyframes float {
+  50% { transform: translateY(-8px) rotate(3deg); }
+}
+
+.sage { background: var(--sage); }
+.lavender { background: var(--lavender); }
+.yellow { background: var(--yellow); }
+.pink { background: var(--pink); }
+
 .cover {
   text-align: center;
-  background: #e8eee8;
+  background: #edf1e9;
 }
-.cover h2 { font-size: clamp(42px, 10vw, 68px); }
-.cover .art { background: #dce8df; font-size: 100px; }
-.controls {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  margin: 20px 0;
-  font: 12px Arial, sans-serif;
+
+.cover h2 {
+  font-size: clamp(42px, 9vw, 67px);
+  margin: 30px 0 10px;
 }
+
+.cover .art {
+  background: #dfe9de;
+  font-size: 105px;
+}
+
+.cover p {
+  max-width: 440px;
+  margin: auto;
+}
+
+.cover-list {
+  background: #f9faf5;
+  padding: 18px;
+  border-radius: 12px;
+  margin-top: 28px;
+  font: 13px/2 Arial, sans-serif;
+  color: #66766a;
+}
+
+.note {
+  background: #f0f3ed;
+  padding: 18px;
+  border-radius: 12px;
+  margin-top: 25px;
+  font: 14px/1.7 Arial, sans-serif;
+  color: #56675b;
+}
+
+.note strong {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.source-note {
+  font: 11px/1.6 Arial, sans-serif;
+  color: #9a9f98;
+  margin-top: 22px;
+}
+
 button {
   border: 0;
+  padding: 12px 21px;
   border-radius: 30px;
-  padding: 12px 20px;
-  background: #82978a;
+  background: #82998a;
   color: white;
   cursor: pointer;
   font-size: 13px;
 }
-button:disabled { opacity: .3; cursor: default; }
+
+button:disabled {
+  opacity: .35;
+  cursor: default;
+}
+
+button:hover:not(:disabled) {
+  background: #627c6b;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.page-dots {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  margin: 20px 0;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d9ded8;
+  cursor: pointer;
+}
+
+.dot.active { background: #82998a; }
+
+.quiz-button {
+  margin-top: 10px;
+}
+
 #answer {
   display: none;
-  margin-top: 12px;
-  font: 14px Arial, sans-serif;
 }
+
 footer {
   text-align: center;
-  padding: 25px;
-  color: #9a9f98;
-  font: 11px Arial, sans-serif;
-  letter-spacing: 1px;
+  padding: 28px 12px;
+  line-height: 2;
+}
+
+@media (max-width: 480px) {
+  header { padding: 23px 10px 17px; }
+  main { margin: 20px auto; padding: 0 12px; }
+  .page { min-height: 480px; border-radius: 14px; }
+  .art { min-height: 155px; font-size: 72px; }
+  p { font-size: 15px; }
+  .navigation button { padding: 11px 15px; }
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -136,93 +277,276 @@ footer {
 </header>
 
 <main>
-  <section class="page active cover">
-    <div class="tag">YOUR DAILY CURIOSITY JOURNAL</div>
-    <h2>A world of wonder, one page at a time.</h2>
-    <div class="art">🌱</div>
-    <p>A little technology. A little science. A little culture. And a few delightful rabbit holes.</p>
-    <div class="note">
-      <strong>INSIDE THIS EDITION</strong>
-      The future of AI · Internet discoveries · Mind & body · Money matters · The fun corner
-    </div>
-  </section>
 
-  <section class="page">
-    <div class="tag">01 — TECHNOLOGY & AI</div>
-    <h2>Meet your future digital assistant.</h2>
-    <div class="art">🤖</div>
-    <h3>What exactly is an AI agent?</h3>
-    <p>A chatbot answers questions. An AI agent can go further: it can plan tasks, use digital tools and complete a sequence of steps towards a goal.</p>
-    <p>Imagine asking a digital assistant to organise a trip. It could compare options, prepare an itinerary and organise the details into a document.</p>
-    <div class="note"><strong>THE LITTLE TAKEAWAY</strong>AI agents can do more than chat, but they still need human supervision.</div>
-  </section>
+<div class="progress-area">
+  <span id="page-label">THE COVER</span>
+  <span id="page-count">01 / 06</span>
+</div>
 
-  <section class="page">
-    <div class="tag">02 — INTERNET RABBIT HOLES</div>
-    <h2>The internet is a cabinet of curiosities.</h2>
-    <div class="art">🔭</div>
-    <h3>Have you explored the night sky online?</h3>
-    <p>Interactive astronomy maps let you explore constellations, planets and stars from your screen. It's a lovely way to discover the universe without leaving your desk.</p>
-    <div class="note"><strong>TODAY'S LITTLE CHALLENGE</strong>Find a constellation you've never heard of. Can you spot it in the real night sky?</div>
-  </section>
+<div class="progress">
+  <div class="progress-fill" id="progress-fill"></div>
+</div>
 
-  <section class="page">
-    <div class="tag">03 — MIND & BODY</div>
-    <h2>A little movement goes a long way.</h2>
-    <div class="art">🌳</div>
-    <h3>The underrated power of a short walk.</h3>
-    <p>A short walk can break up long periods of sitting, add movement to your day and give your mind a change of scenery.</p>
-    <p>You don't have to turn every walk into a workout. Sometimes ten minutes outside is a lovely reset.</p>
-    <div class="note"><strong>TRY THIS</strong>Take a short walk today. Notice three things you usually walk past.</div>
-  </section>
+<section class="page active cover">
+  <div class="eyebrow">YOUR DAILY CURIOSITY JOURNAL</div>
 
-  <section class="page">
-    <div class="tag">04 — MONEY, MADE FRIENDLIER</div>
-    <h2>Money can grow on money?</h2>
-    <div class="art">🌿</div>
-    <h3>Say hello to compound interest.</h3>
-    <p>When your savings earn interest, and that interest also starts earning interest, your money can grow in a snowball-like way.</p>
-    <div class="note"><strong>A TINY EXAMPLE</strong>₹1,000 growing by 10% becomes ₹1,100. Another 10% growth makes it ₹1,210. This is an illustrative example, not a guaranteed return.</div>
-  </section>
+  <p class="meta" id="edition-date"></p>
 
-  <section class="page">
-    <div class="tag">05 — THE FUN CORNER</div>
-    <h2>A little curiosity quiz.</h2>
-    <div class="art">✨</div>
-    <h3>Which planet has the shortest day in our solar system?</h3>
-    <p>Take a guess before revealing the answer.</p>
-    <button onclick="document.getElementById('answer').style.display='block'">Reveal the answer</button>
-    <div id="answer" class="note"><strong>JUPITER!</strong>It completes one rotation in roughly 10 hours.</div>
-    <div class="note"><strong>UNTIL TOMORROW...</strong>Keep asking questions. Keep finding wonderful things.</div>
-  </section>
+  <h2>A world of wonder, one page at a time.</h2>
 
-  <div class="controls">
-    <button id="prev" onclick="move(-1)" disabled>← Previous</button>
-    <span id="counter">1 / 6</span>
-    <button id="next" onclick="move(1)">Next →</button>
+  <div class="art">
+    <span>🌱</span>
   </div>
+
+  <p>
+    A little technology. A little science.
+    A little culture. And a few delightful
+    rabbit holes.
+  </p>
+
+  <div class="cover-list">
+    <strong>INSIDE THIS EDITION</strong><br>
+    01 · The future of AI<br>
+    02 · Internet rabbit holes<br>
+    03 · Mind & body<br>
+    04 · Money matters<br>
+    05 · The fun corner
+  </div>
+</section>
+
+<section class="page">
+  <div class="eyebrow">01 — TECHNOLOGY & AI</div>
+
+  <h2>Meet your future digital assistant.</h2>
+
+  <div class="art sage"><span>🤖</span></div>
+
+  <h3>What exactly is an AI agent?</h3>
+
+  <p>
+    A chatbot answers questions. An AI agent can
+    go further: it can plan tasks, use digital tools
+    and complete a sequence of steps towards a goal.
+  </p>
+
+  <p>
+    Imagine asking a digital assistant to organise
+    a trip. It could compare options, prepare an
+    itinerary and organise the details into a document.
+  </p>
+
+  <div class="note">
+    <strong>THE LITTLE TAKEAWAY</strong>
+    AI agents can do more than chat, but they still
+    need human supervision.
+  </div>
+</section>
+
+<section class="page">
+  <div class="eyebrow">02 — INTERNET RABBIT HOLES</div>
+
+  <h2>The internet is a cabinet of curiosities.</h2>
+
+  <div class="art lavender"><span>🔭</span></div>
+
+  <h3>Have you explored the night sky online?</h3>
+
+  <p>
+    Interactive astronomy maps let you explore
+    constellations, planets and stars from your screen.
+    It's a lovely way to discover the universe without
+    leaving your desk.
+  </p>
+
+  <div class="note">
+    <strong>TODAY'S LITTLE CHALLENGE</strong>
+    Find a constellation you've never heard of.
+    Can you spot it in the real night sky?
+  </div>
+</section>
+
+<section class="page">
+  <div class="eyebrow">03 — MIND & BODY</div>
+
+  <h2>A little movement goes a long way.</h2>
+
+  <div class="art sage"><span>🌳</span></div>
+
+  <h3>The underrated power of a short walk.</h3>
+
+  <p>
+    A short walk can break up long periods of sitting,
+    add movement to your day and give your mind
+    a change of scenery.
+  </p>
+
+  <p>
+    You don't have to turn every walk into a workout.
+    Sometimes ten minutes outside is a lovely reset.
+  </p>
+
+  <div class="note">
+    <strong>TRY THIS</strong>
+    Take a short walk today. Notice three things
+    you usually walk past.
+  </div>
+</section>
+
+<section class="page">
+  <div class="eyebrow">04 — MONEY, MADE FRIENDLIER</div>
+
+  <h2>Money can grow on money?</h2>
+
+  <div class="art yellow"><span>🌿</span></div>
+
+  <h3>Say hello to compound interest.</h3>
+
+  <p>
+    When your savings earn interest, and that interest
+    also starts earning interest, your money can grow
+    in a snowball-like way.
+  </p>
+
+  <div class="note">
+    <strong>A TINY EXAMPLE</strong>
+    ₹1,000 growing by 10% becomes ₹1,100.
+    Another 10% growth makes it ₹1,210.
+    <br><br>
+    <small>Illustrative maths only. Actual returns are not guaranteed.</small>
+  </div>
+</section>
+
+<section class="page">
+  <div class="eyebrow">05 — THE FUN CORNER</div>
+
+  <h2>A little curiosity quiz.</h2>
+
+  <div class="art pink"><span>✨</span></div>
+
+  <h3>Which planet has the shortest day in our solar system?</h3>
+
+  <p>Take a guess before revealing the answer.</p>
+
+  <button class="quiz-button" onclick="revealAnswer()">
+    Reveal the answer
+  </button>
+
+  <div class="note" id="answer">
+    <strong>JUPITER!</strong>
+    It completes one rotation in roughly 10 hours.
+  </div>
+
+  <div class="note">
+    <strong>UNTIL TOMORROW...</strong>
+    Keep asking questions. Keep finding wonderful things.
+  </div>
+</section>
+
+<div class="page-dots" id="dots"></div>
+
+<div class="navigation">
+  <button id="prev" onclick="move(-1)" disabled>← Previous</button>
+  <button id="next" onclick="move(1)">Next →</button>
+</div>
+
 </main>
 
-<footer>MADE FOR THE CURIOUS · THE CURIOUS TIMES ✳</footer>
+<footer>
+  MADE FOR THE CURIOUS ✳<br>
+  THE CURIOUS TIMES
+</footer>
 
 <script>
 let current = 0;
-const pages = document.querySelectorAll('.page');
 
-function move(direction) {
-  pages[current].classList.remove('active');
-  current += direction;
-  pages[current].classList.add('active');
+const pages = document.querySelectorAll(".page");
+const labels = [
+  "THE COVER",
+  "TECHNOLOGY & AI",
+  "INTERNET DISCOVERIES",
+  "MIND & BODY",
+  "MONEY MATTERS",
+  "THE FUN CORNER"
+];
 
-  document.getElementById('counter').textContent =
-    (current + 1) + ' / ' + pages.length;
+const dotsContainer = document.getElementById("dots");
 
-  document.getElementById('prev').disabled = current === 0;
-  document.getElementById('next').disabled =
+pages.forEach((page, index) => {
+  const dot = document.createElement("div");
+  dot.className = "dot";
+  dot.addEventListener("click", () => showPage(index));
+  dotsContainer.appendChild(dot);
+});
+
+const dots = document.querySelectorAll(".dot");
+
+function showPage(index) {
+  pages[current].classList.remove("active");
+
+  current = index;
+
+  pages[current].classList.add("active");
+
+  document.getElementById("page-label").textContent =
+    labels[current];
+
+  document.getElementById("page-count").textContent =
+    String(current + 1).padStart(2, "0") +
+    " / " + String(pages.length).padStart(2, "0");
+
+  document.getElementById("progress-fill").style.width =
+    ((current + 1) / pages.length * 100) + "%";
+
+  document.getElementById("prev").disabled = current === 0;
+  document.getElementById("next").disabled =
     current === pages.length - 1;
 
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  dots.forEach((dot, index) => {
+    dot.classList.toggle("active", index === current);
+  });
+
+  window.scrollTo({ top: 0, behavior: "smooth" });
 }
+
+function move(direction) {
+  const nextPage = current + direction;
+
+  if (nextPage >= 0 && nextPage < pages.length) {
+    showPage(nextPage);
+  }
+}
+
+function revealAnswer() {
+  document.getElementById("answer").style.display = "block";
+}
+
+const today = new Date();
+
+document.getElementById("edition-date").textContent =
+  today.toLocaleDateString("en-IN", {
+    day: "numeric",
+    month: "long",
+    year: "numeric"
+  });
+
+showPage(0);
+
+// Mobile swipe navigation
+let touchStartX = 0;
+
+document.addEventListener("touchstart", event => {
+  touchStartX = event.changedTouches[0].screenX;
+}, { passive: true });
+
+document.addEventListener("touchend", event => {
+  const difference =
+    event.changedTouches[0].screenX - touchStartX;
+
+  if (Math.abs(difference) > 70) {
+    if (difference < 0) move(1);
+    else move(-1);
+  }
+}, { passive: true });
 </script>
 
 </body>
