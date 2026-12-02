@@ -1,462 +1,208 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Curious Times</title>
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=DM+Sans:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
-:root {
-  --paper: #f7f5ef;
-  --card: #fffefa;
-  --ink: #34483d;
-  --muted: #849187;
-  --sage: #e7eee7;
-  --lavender: #eeebf5;
-  --yellow: #f5edda;
-  --pink: #f5e9e5;
+:root{
+  --paper:#f7f1e3; --paper2:#efe6d0; --green:#1f4d3a; --lav:#cfc3e8; --butter:#f6dc7a; --coral:#d9694a; --ink:#1d1b18; --rule:#1f4d3a;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
-
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: Georgia, serif;
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--paper:#1a1f1b; --paper2:#232a24; --green:#a8d5b9; --lav:#4a4268; --butter:#d9bd5a; --coral:#e8836a; --ink:#ece6d6; --rule:#a8d5b9; color-scheme:dark}
 }
+:root[data-theme="dark"]{--paper:#1a1f1b; --paper2:#232a24; --green:#a8d5b9; --lav:#4a4268; --butter:#d9bd5a; --coral:#e8836a; --ink:#ece6d6; --rule:#a8d5b9; color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.55 'DM Sans',system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.1rem}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--green);margin:0;line-height:1.05}
+.tag{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--coral)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 
-header {
-  text-align: center;
-  padding: 28px 15px 22px;
-  border-bottom: 1px solid #e4e1d8;
+/* masthead */
+.top{display:flex;justify-content:space-between;gap:1rem;font-size:.8rem;padding:.7rem 0;border-bottom:1px solid var(--rule)}
+.mast{text-align:center;padding:1.2rem 0 .6rem}
+.mast h1{font-size:clamp(2.6rem,9vw,5.4rem);font-weight:800;letter-spacing:-.02em}
+.mast p{margin:.2rem 0 0;font-family:'Caveat',cursive;font-size:1.4rem;color:var(--coral)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem 1.3rem;padding:.7rem 0;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);font-weight:500}
+nav a{text-decoration:none;padding:.15rem 0}
+nav a[aria-current]{color:var(--coral);border-bottom:2px solid var(--coral)}
+nav a:hover{color:var(--coral)}
+
+/* lead */
+.lead{display:grid;grid-template-columns:1.25fr 1fr;gap:2rem;padding:2rem 0;border-bottom:1px solid var(--rule)}
+.art{position:relative;min-height:340px;background:var(--lav);border-radius:60% 40% 55% 45%/50% 55% 45% 50%;overflow:hidden}
+.art i{position:absolute;display:block;border-radius:50%}
+.art .sun{width:46%;aspect-ratio:1;background:var(--butter);top:12%;right:12%}
+.art .hill{width:120%;height:55%;background:var(--green);left:-10%;bottom:-22%;border-radius:50% 50% 0 0}
+.art .hill2{width:80%;height:40%;background:var(--coral);left:30%;bottom:-18%;border-radius:50% 50% 0 0}
+.art .dot{width:14px;height:14px;background:var(--paper);top:30%;left:22%}
+.art .dot.b{top:22%;left:40%;width:8px;height:8px}
+.art .note{position:absolute;left:1rem;bottom:1rem;font:600 1.15rem 'Caveat',cursive;color:var(--paper);transform:rotate(-4deg);z-index:2}
+.lead h2{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;margin:.5rem 0 .8rem}
+.lead p.intro{font-family:'Fraunces',Georgia,serif;font-size:1.2rem;line-height:1.45;margin:0 0 1rem}
+.meta{font-size:.82rem;opacity:.75;margin-bottom:1.1rem}
+.btn{display:inline-block;background:var(--green);color:var(--paper);padding:.7rem 1.3rem;border-radius:999px;text-decoration:none;font-weight:700;border:0;font-size:1rem;cursor:pointer}
+:root:not([data-theme="light"]) .btn{}
+.btn:hover{background:var(--coral)}
+
+/* grid */
+.cols{display:grid;grid-template-columns:2fr 1fr;gap:2rem;padding:2rem 0}
+.stories{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 1.6rem}
+.story h3{font-size:1.45rem;margin:.3rem 0 .4rem}
+.story p{margin:0;font-size:.95rem}
+.story.wide{grid-column:1/-1;display:grid;grid-template-columns:140px 1fr;gap:1.2rem;align-items:center;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:1.2rem 0}
+.story.wide h3{font-size:1.9rem;font-style:italic;font-weight:500}
+.thumb{height:130px;border-radius:12px;position:relative;overflow:hidden;margin-bottom:.4rem}
+.t1{background:var(--butter)}
+.t1:after{content:"";position:absolute;inset:25% 20%;border:4px solid var(--green);border-radius:50%;box-shadow:18px 12px 0 -2px var(--coral)}
+.t2{background:var(--paper2);background-image:repeating-linear-gradient(45deg,var(--lav) 0 10px,transparent 10px 22px)}
+.t3{background:var(--coral);border-radius:80px 12px 80px 12px}
+.t4{background:var(--green);border-radius:50%;width:130px}
+.t4:after{content:"";position:absolute;inset:30%;background:var(--butter);border-radius:50% 0 50% 0}
+aside{border-left:1px solid var(--rule);padding-left:1.6rem}
+.five h2{font-size:1.7rem;margin-bottom:.6rem}
+.five ol{margin:0;padding:0;list-style:none;counter-reset:n}
+.five li{counter-increment:n;padding:.7rem 0;border-top:1px dotted var(--rule);font-size:.95rem}
+.five li:before{content:counter(n);font:800 1.4rem 'Fraunces',serif;color:var(--coral);margin-right:.5rem}
+.five li b{display:block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+
+/* extras */
+.extras{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:0 0 2.5rem}
+.box{padding:1.2rem;border-radius:18px 4px 18px 4px;min-height:220px}
+.fact{background:var(--butter);color:#1d1b18;transform:rotate(-1deg)}
+.fact h3,.puz h3,.comic h3{color:inherit;font-size:1.3rem;margin-bottom:.5rem}
+.fact .hand{font:600 1.3rem/1.2 'Caveat',cursive}
+.quiz{background:var(--paper2);border:2px solid var(--green)}
+.quiz h3{font-size:1.2rem;margin-bottom:.6rem}
+.opt{display:block;width:100%;text-align:left;margin:.3rem 0;padding:.5rem .7rem;border:1.5px solid var(--green);border-radius:10px;background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover{background:var(--lav)}
+.opt.right{background:var(--green);color:var(--paper)}
+.opt.wrong{background:var(--coral);color:#fff;border-color:var(--coral)}
+.fb{font-size:.85rem;margin-top:.5rem;min-height:2.4em}
+.puz{background:var(--lav);color:#1d1b18;font-family:'DM Sans',sans-serif}
+:root:not([data-theme="light"]) .puz{}
+.cw{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:.6rem 0;max-width:170px}
+.cw span{aspect-ratio:1;background:#f7f1e3;display:grid;place-items:center;font:700 .7rem monospace;color:#1f4d3a}
+.cw span.k{background:#1d1b18}
+.comic{background:var(--coral);color:#1d1b18}
+.comic .panels{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:.5rem}
+.comic .panels div{background:#f7f1e3;border:2px solid #1d1b18;aspect-ratio:1;padding:.35rem;font:600 .95rem/1.05 'Caveat',cursive}
+footer{border-top:3px double var(--rule);padding:1.2rem 0 2rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+@media(max-width:860px){
+  .lead,.cols{grid-template-columns:1fr}
+  aside{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:1.4rem}
+  .extras{grid-template-columns:1fr 1fr}
+  .art{min-height:260px}
 }
-
-header small, .eyebrow, .meta, footer {
-  font-family: Arial, sans-serif;
-  letter-spacing: 2px;
-  font-size: 10px;
-  color: var(--muted);
+@media(max-width:520px){
+  .stories,.extras{grid-template-columns:1fr}
+  .story.wide{grid-template-columns:1fr}
+  .top{flex-direction:column;gap:.1rem;text-align:center}
 }
-
-header h1 {
-  font-size: clamp(29px, 7vw, 49px);
-  margin: 13px 0 7px;
-  letter-spacing: -2px;
-}
-
-header p {
-  font: 10px Arial, sans-serif;
-  letter-spacing: 2px;
-  color: var(--muted);
-}
-
-main {
-  max-width: 760px;
-  margin: 30px auto;
-  padding: 0 16px;
-}
-
-.progress-area {
-  display: flex;
-  justify-content: space-between;
-  font: 11px Arial, sans-serif;
-  color: var(--muted);
-  margin-bottom: 10px;
-}
-
-.progress {
-  height: 3px;
-  background: #e4e4dc;
-  border-radius: 10px;
-  overflow: hidden;
-  margin-bottom: 20px;
-}
-
-.progress-fill {
-  height: 100%;
-  width: 16.66%;
-  background: #82998a;
-  transition: width .3s ease;
-}
-
-.page {
-  display: none;
-  background: var(--card);
-  border-radius: 18px;
-  padding: clamp(23px, 6vw, 52px);
-  min-height: 510px;
-  box-shadow: 0 8px 35px #34483d0b;
-  animation: appear .3s ease;
-}
-
-.page.active { display: block; }
-
-@keyframes appear {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.eyebrow {
-  font-weight: bold;
-  text-transform: uppercase;
-}
-
-h2 {
-  font-size: clamp(34px, 7vw, 52px);
-  line-height: 1.08;
-  letter-spacing: -1.8px;
-  margin: 22px 0;
-}
-
-h3 {
-  font-size: 25px;
-  line-height: 1.25;
-  margin-bottom: 12px;
-}
-
-p {
-  color: #6c796f;
-  font-size: 16px;
-  line-height: 1.8;
-}
-
-.art {
-  min-height: 190px;
-  border-radius: 15px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 88px;
-  margin: 25px 0;
-  position: relative;
-  overflow: hidden;
-}
-
-.art span {
-  display: block;
-  animation: float 4s ease-in-out infinite;
-}
-
-@keyframes float {
-  50% { transform: translateY(-8px) rotate(3deg); }
-}
-
-.sage { background: var(--sage); }
-.lavender { background: var(--lavender); }
-.yellow { background: var(--yellow); }
-.pink { background: var(--pink); }
-
-.cover {
-  text-align: center;
-  background: #edf1e9;
-}
-
-.cover h2 {
-  font-size: clamp(42px, 9vw, 67px);
-  margin: 30px 0 10px;
-}
-
-.cover .art {
-  background: #dfe9de;
-  font-size: 105px;
-}
-
-.cover p {
-  max-width: 440px;
-  margin: auto;
-}
-
-.cover-list {
-  background: #f9faf5;
-  padding: 18px;
-  border-radius: 12px;
-  margin-top: 28px;
-  font: 13px/2 Arial, sans-serif;
-  color: #66766a;
-}
-
-.note {
-  background: #f0f3ed;
-  padding: 18px;
-  border-radius: 12px;
-  margin-top: 25px;
-  font: 14px/1.7 Arial, sans-serif;
-  color: #56675b;
-}
-
-.note strong {
-  display: block;
-  margin-bottom: 7px;
-  font-size: 10px;
-  letter-spacing: 1.5px;
-}
-
-.source-note {
-  font: 11px/1.6 Arial, sans-serif;
-  color: #9a9f98;
-  margin-top: 22px;
-}
-
-button {
-  border: 0;
-  padding: 12px 21px;
-  border-radius: 30px;
-  background: #82998a;
-  color: white;
-  cursor: pointer;
-  font-size: 13px;
-}
-
-button:disabled {
-  opacity: .35;
-  cursor: default;
-}
-
-button:hover:not(:disabled) {
-  background: #627c6b;
-}
-
-.navigation {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin: 20px 0;
-}
-
-.page-dots {
-  display: flex;
-  justify-content: center;
-  gap: 7px;
-  margin: 20px 0;
-}
-
-.dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #d9ded8;
-  cursor: pointer;
-}
-
-.dot.active { background: #82998a; }
-
-.quiz-button {
-  margin-top: 10px;
-}
-
-#answer {
-  display: none;
-}
-
-footer {
-  text-align: center;
-  padding: 28px 12px;
-  line-height: 2;
-}
-
-@media (max-width: 480px) {
-  header { padding: 23px 10px 17px; }
-  main { margin: 20px auto; padding: 0 12px; }
-  .page { min-height: 480px; border-radius: 14px; }
-  .art { min-height: 155px; font-size: 72px; }
-  p { font-size: 15px; }
-  .navigation button { padding: 11px 15px; }
+@media (prefers-reduced-motion:no-preference){
+  .mast h1{animation:in .9s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 }
 </style>
 </head>
-
 <body>
+<div class="wrap">
+  <div class="top"><span>Wednesday, 2 December 2026</span><span>Edition No. 1 · Sample issue</span></div>
+  <header class="mast">
+    <h1>The Curious Times</h1>
+    <p>A little more curious every day.</p>
+  </header>
+  <nav aria-label="Sections">
+    <a href="#" aria-current="page">Home</a><a href="#world">World</a><a href="#tech">Technology</a><a href="#biz">Business</a><a href="#sci">Science</a><a href="#health">Health</a><a href="#anime">Anime</a><a href="#money">Money</a><a href="#play">Play</a>
+  </nav>
 
-<header>
-  <small>A LITTLE DAILY DOSE OF EVERYTHING</small>
-  <h1>THE CURIOUS TIMES ✳</h1>
-  <p>STAY CURIOUS. STAY A LITTLE WEIRD.</p>
-</header>
+  <section class="lead" aria-label="Lead story">
+    <div class="art" role="img" aria-label="Illustration of a sun over green and coral hills">
+      <i class="sun"></i><i class="hill"></i><i class="hill2"></i><i class="dot"></i><i class="dot b"></i>
+      <span class="note">the sky keeps secrets</span>
+    </div>
+    <div>
+      <span class="tag">Science</span>
+      <h2>Why the sky turns green before a storm</h2>
+      <p class="intro">Farmers have long trusted the odd green tint as a warning. Scientists are still untangling how light, water and dust conspire to paint it.</p>
+      <div class="meta">6 min read · Staff report · 2 December 2026</div>
+      <a class="btn" href="#sci">Read the story</a>
+    </div>
+  </section>
 
-<main>
+  <div class="cols">
+    <div class="stories">
+      <article class="story wide">
+        <div class="thumb t1"></div>
+        <div><span class="tag">Technology</span><h3>The quiet return of the paper map</h3><p>Navigation apps do the work. So why are sales of folded maps climbing again?</p></div>
+      </article>
+      <article class="story"><div class="thumb t2"></div><span class="tag">World</span><h3>A village that swapped clocks for tides</h3><p>On a remote island, the day starts when the water leaves.</p></article>
+      <article class="story"><div class="thumb t3"></div><span class="tag">Health</span><h3>What your sleep schedule says about your week</h3><p>Researchers followed 400 sleepers. Weekends told the real story.</p></article>
+      <article class="story"><div class="thumb t4"></div><span class="tag">Anime</span><h3>How hand-drawn rain became a genre of its own</h3><p>Animators explain the craft behind a thousand falling lines.</p></article>
+      <article class="story"><div class="thumb t1" style="background:var(--lav)"></div><span class="tag">Money</span><h3>The lunch budget that paid for a degree</h3><p>Small habits, compounding quietly, for twelve years.</p></article>
+    </div>
+    <aside class="five">
+      <h2>Five things worth knowing today</h2>
+      <ol>
+        <li><b>World</b>Two neighbouring cities agreed to share a single flood-warning system.</li>
+        <li><b>Technology</b>A new battery design charges in the time it takes to boil an egg.</li>
+        <li><b>Business</b>Independent bookshops report their busiest December in a decade.</li>
+        <li><b>Science</b>Astronomers spotted a comet that will be visible without a telescope.</li>
+        <li><b>Health</b>A short daily walk is linked to better mood in a large new review.</li>
+      </ol>
+    </aside>
+  </div>
 
-<div class="progress-area">
-  <span id="page-label">THE COVER</span>
-  <span id="page-count">01 / 06</span>
+  <section class="extras" id="play" aria-label="Today in Play">
+    <div class="box fact">
+      <h3>Today’s curious fact</h3>
+      <p class="hand">Honey never spoils. Jars found in ancient tombs were still safe to eat.</p>
+    </div>
+    <div class="box quiz">
+      <h3>Quick quiz: which planet has the shortest day?</h3>
+      <div id="opts">
+        <button class="opt" data-a="0">Mars</button>
+        <button class="opt" data-a="1">Jupiter</button>
+        <button class="opt" data-a="0">Venus</button>
+      </div>
+      <div class="fb" id="fb" aria-live="polite"></div>
+    </div>
+    <div class="box puz">
+      <h3>Today’s puzzle</h3>
+      <div class="cw" aria-hidden="true">
+        <span>M</span><span>O</span><span>O</span><span>N</span><span class="k"></span>
+        <span class="k"></span><span></span><span class="k"></span><span></span><span class="k"></span>
+        <span>S</span><span>T</span><span>A</span><span>R</span><span></span>
+      </div>
+      <p style="margin:0;font-size:.9rem">Mini crossword. Four clues, five minutes.</p>
+    </div>
+    <div class="box comic">
+      <h3>Little discovery</h3>
+      <div class="panels"><div>Octopus has three hearts.</div><div>Two for the gills!</div><div>One for the rest.</div><div>Busy chest.</div></div>
+    </div>
+  </section>
+
+  <footer><span>© 2026 The Curious Times. Sample content for design review.</span><span>Next edition tomorrow morning.</span></footer>
 </div>
-
-<div class="progress">
-  <div class="progress-fill" id="progress-fill"></div>
-</div>
-
-<section class="page active cover">
-  <div class="eyebrow">YOUR DAILY CURIOSITY JOURNAL</div>
-
-  <p class="meta" id="edition-date"></p>
-
-  <h2>A world of wonder, one page at a time.</h2>
-
-  <div class="art">
-    <span>🌱</span>
-  </div>
-
-  <p>
-    A little technology. A little science.
-    A little culture. And a few delightful
-    rabbit holes.
-  </p>
-
-  <div class="cover-list">
-    <strong>INSIDE THIS EDITION</strong><br>
-    01 · The future of AI<br>
-    02 · Internet rabbit holes<br>
-    03 · Mind & body<br>
-    04 · Money matters<br>
-    05 · The fun corner
-  </div>
-</section>
-
-<section class="page">
-  <div class="eyebrow">01 — TECHNOLOGY & AI</div>
-
-  <h2>Meet your future digital assistant.</h2>
-
-  <div class="art sage"><span>🤖</span></div>
-
-  <h3>What exactly is an AI agent?</h3>
-
-  <p>
-    A chatbot answers questions. An AI agent can
-    go further: it can plan tasks, use digital tools
-    and complete a sequence of steps towards a goal.
-  </p>
-
-  <p>
-    Imagine asking a digital assistant to organise
-    a trip. It could compare options, prepare an
-    itinerary and organise the details into a document.
-  </p>
-
-  <div class="note">
-    <strong>THE LITTLE TAKEAWAY</strong>
-    AI agents can do more than chat, but they still
-    need human supervision.
-  </div>
-</section>
-
-<section class="page">
-  <div class="eyebrow">02 — INTERNET RABBIT HOLES</div>
-
-  <h2>The internet is a cabinet of curiosities.</h2>
-
-  <div class="art lavender"><span>🔭</span></div>
-
-  <h3>Have you explored the night sky online?</h3>
-
-  <p>
-    Interactive astronomy maps let you explore
-    constellations, planets and stars from your screen.
-    It's a lovely way to discover the universe without
-    leaving your desk.
-  </p>
-
-  <div class="note">
-    <strong>TODAY'S LITTLE CHALLENGE</strong>
-    Find a constellation you've never heard of.
-    Can you spot it in the real night sky?
-  </div>
-</section>
-
-<section class="page">
-  <div class="eyebrow">03 — MIND & BODY</div>
-
-  <h2>A little movement goes a long way.</h2>
-
-  <div class="art sage"><span>🌳</span></div>
-
-  <h3>The underrated power of a short walk.</h3>
-
-  <p>
-    A short walk can break up long periods of sitting,
-    add movement to your day and give your mind
-    a change of scenery.
-  </p>
-
-  <p>
-    You don't have to turn every walk into a workout.
-    Sometimes ten minutes outside is a lovely reset.
-  </p>
-
-  <div class="note">
-    <strong>TRY THIS</strong>
-    Take a short walk today. Notice three things
-    you usually walk past.
-  </div>
-</section>
-
-<section class="page">
-  <div class="eyebrow">04 — MONEY, MADE FRIENDLIER</div>
-
-  <h2>Money can grow on money?</h2>
-
-  <div class="art yellow"><span>🌿</span></div>
-
-  <h3>Say hello to compound interest.</h3>
-
-  <p>
-    When your savings earn interest, and that interest
-    also starts earning interest, your money can grow
-    in a snowball-like way.
-  </p>
-
-  <div class="note">
-    <strong>A TINY EXAMPLE</strong>
-    ₹1,000 growing by 10% becomes ₹1,100.
-    Another 10% growth makes it ₹1,210.
-    <br><br>
-    <small>Illustrative maths only. Actual returns are not guaranteed.</small>
-  </div>
-</section>
-
-<section class="page">
-  <div class="eyebrow">05 — THE FUN CORNER</div>
-
-  <h2>A little curiosity quiz.</h2>
-
-  <div class="art pink"><span>✨</span></div>
-
-  <h3>Which planet has the shortest day in our solar system?</h3>
-
-  <p>Take a guess before revealing the answer.</p>
-
-  <button class="quiz-button" onclick="revealAnswer()">
-    Reveal the answer
-  </button>
-
-  <div class="note" id="answer">
-    <strong>JUPITER!</strong>
-    It completes one rotation in roughly 10 hours.
-  </div>
-
-  <div class="note">
-    <strong>UNTIL TOMORROW...</strong>
-    Keep asking questions. Keep finding wonderful things.
-  </div>
-</section>
-
-<div class="page-dots" id="dots"></div>
-
-<div class="navigation">
-  <button id="prev" onclick="move(-1)" disabled>← Previous</button>
-  <button id="next" onclick="move(1)">Next →</button>
-</div>
-
-</main>
-
-<footer>
-  MADE FOR THE CURIOUS ✳<br>
-  THE CURIOUS TIMES
-</footer>
-
-<script src="magazine.js"></script>
-
+<script>
+(function(){
+  var fb=document.getElementById('fb'),btns=document.querySelectorAll('.opt'),done=false;
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    if(done)return; done=true;
+    var ok=b.dataset.a==='1';
+    b.classList.add(ok?'right':'wrong');
+    btns.forEach(function(x){if(x.dataset.a==='1')x.classList.add('right')});
+    fb.textContent=ok?'Correct. Jupiter spins once in about 10 hours.':'Not quite. Jupiter spins once in about 10 hours.';
+  })});
+})();
+</script>
 </body>
 </html>
