@@ -2,34 +2,19 @@
 {
   "feeds": [
     {
-      "name": "BBC World",
-      "category": "World",
-      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
-    },
-    {
-      "name": "BBC Technology",
-      "category": "Technology & AI",
-      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
-    },
-    {
       "name": "BBC Business",
       "category": "Business & Startups",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
     },
     {
+      "name": "Livemint Money",
+      "category": "Business & Startups",
+      "url": "https://www.livemint.com/rss/moneyRSS"
+    },
+    {
       "name": "BBC Health",
-      "category": "Health & Wellness",
+      "category": "Health",
       "url": "https://feeds.bbci.co.uk/news/health/rss.xml"
-    },
-    {
-      "name": "TechCrunch",
-      "category": "Technology & AI",
-      "url": "https://techcrunch.com/feed/"
-    },
-    {
-      "name": "NASA",
-      "category": "Science & Discoveries",
-      "url": "https://www.nasa.gov/news-release/feed/"
     },
     {
       "name": "Anime News Network",
@@ -37,19 +22,24 @@
       "url": "https://www.animenewsnetwork.com/news/rss.xml?ann-edition=us"
     },
     {
-      "name": "Livemint Money",
-      "category": "Money & Markets",
-      "url": "https://www.livemint.com/rss/moneyRSS"
+      "name": "NASA",
+      "category": "Science",
+      "url": "https://www.nasa.gov/news-release/feed/"
+    },
+    {
+      "name": "BBC Technology",
+      "category": "AI & Automation",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+    },
+    {
+      "name": "TechCrunch",
+      "category": "Business & Startups",
+      "url": "https://techcrunch.com/feed/"
     },
     {
       "name": "Livemint Technology",
-      "category": "Technology & AI",
+      "category": "AI & Automation",
       "url": "https://www.livemint.com/rss/technologyRSS"
-    },
-    {
-      "name": "Hacker News",
-      "category": "Internet Discoveries",
-      "url": "https://hnrss.org/frontpage"
     }
   ]
 }
