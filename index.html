@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Curious Times</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f4f2ed;
+  color: #34463d;
+  font-family: Georgia, serif;
+}
+header {
+  text-align: center;
+  padding: 24px 15px 15px;
+  border-bottom: 1px solid #deded4;
+}
+header small {
+  letter-spacing: 3px;
+  font: 11px Arial, sans-serif;
+  color: #829286;
+}
+header h1 {
+  font-size: clamp(30px, 7vw, 52px);
+  margin: 12px 0 5px;
+  letter-spacing: -2px;
+}
+header p {
+  font: 11px Arial, sans-serif;
+  letter-spacing: 2px;
+}
+main {
+  max-width: 680px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+.page {
+  display: none;
+  background: #fffefa;
+  border-radius: 18px;
+  padding: clamp(24px, 6vw, 48px);
+  min-height: 440px;
+  box-shadow: 0 8px 35px #34463d12;
+  animation: appear .3s ease;
+}
+.page.active { display: block; }
+@keyframes appear {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.tag {
+  font: bold 10px Arial, sans-serif;
+  letter-spacing: 2px;
+  color: #829286;
+}
+h2 {
+  font-size: clamp(32px, 7vw, 49px);
+  line-height: 1.08;
+  margin: 20px 0;
+  letter-spacing: -1.5px;
+}
+h3 {
+  font-size: 25px;
+  line-height: 1.25;
+}
+p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #68746b;
+}
+.art {
+  min-height: 150px;
+  border-radius: 14px;
+  background: #e8eee8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 75px;
+  margin: 25px 0;
+}
+.note {
+  background: #edf1eb;
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 25px;
+  font: 14px/1.7 Arial, sans-serif;
+}
+.note strong { display: block; margin-bottom: 5px; }
+.cover {
+  text-align: center;
+  background: #e8eee8;
+}
+.cover h2 { font-size: clamp(42px, 10vw, 68px); }
+.cover .art { background: #dce8df; font-size: 100px; }
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0;
+  font: 12px Arial, sans-serif;
+}
+button {
+  border: 0;
+  border-radius: 30px;
+  padding: 12px 20px;
+  background: #82978a;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+button:disabled { opacity: .3; cursor: default; }
+#answer {
+  display: none;
+  margin-top: 12px;
+  font: 14px Arial, sans-serif;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #9a9f98;
+  font: 11px Arial, sans-serif;
+  letter-spacing: 1px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <small>A LITTLE DAILY DOSE OF EVERYTHING</small>
+  <h1>THE CURIOUS TIMES ✳</h1>
+  <p>STAY CURIOUS. STAY A LITTLE WEIRD.</p>
+</header>
+
+<main>
+  <section class="page active cover">
+    <div class="tag">YOUR DAILY CURIOSITY JOURNAL</div>
+    <h2>A world of wonder, one page at a time.</h2>
+    <div class="art">🌱</div>
+    <p>A little technology. A little science. A little culture. And a few delightful rabbit holes.</p>
+    <div class="note">
+      <strong>INSIDE THIS EDITION</strong>
+      The future of AI · Internet discoveries · Mind & body · Money matters · The fun corner
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="tag">01 — TECHNOLOGY & AI</div>
+    <h2>Meet your future digital assistant.</h2>
+    <div class="art">🤖</div>
+    <h3>What exactly is an AI agent?</h3>
+    <p>A chatbot answers questions. An AI agent can go further: it can plan tasks, use digital tools and complete a sequence of steps towards a goal.</p>
+    <p>Imagine asking a digital assistant to organise a trip. It could compare options, prepare an itinerary and organise the details into a document.</p>
+    <div class="note"><strong>THE LITTLE TAKEAWAY</strong>AI agents can do more than chat, but they still need human supervision.</div>
+  </section>
+
+  <section class="page">
+    <div class="tag">02 — INTERNET RABBIT HOLES</div>
+    <h2>The internet is a cabinet of curiosities.</h2>
+    <div class="art">🔭</div>
+    <h3>Have you explored the night sky online?</h3>
+    <p>Interactive astronomy maps let you explore constellations, planets and stars from your screen. It's a lovely way to discover the universe without leaving your desk.</p>
+    <div class="note"><strong>TODAY'S LITTLE CHALLENGE</strong>Find a constellation you've never heard of. Can you spot it in the real night sky?</div>
+  </section>
+
+  <section class="page">
+    <div class="tag">03 — MIND & BODY</div>
+    <h2>A little movement goes a long way.</h2>
+    <div class="art">🌳</div>
+    <h3>The underrated power of a short walk.</h3>
+    <p>A short walk can break up long periods of sitting, add movement to your day and give your mind a change of scenery.</p>
+    <p>You don't have to turn every walk into a workout. Sometimes ten minutes outside is a lovely reset.</p>
+    <div class="note"><strong>TRY THIS</strong>Take a short walk today. Notice three things you usually walk past.</div>
+  </section>
+
+  <section class="page">
+    <div class="tag">04 — MONEY, MADE FRIENDLIER</div>
+    <h2>Money can grow on money?</h2>
+    <div class="art">🌿</div>
+    <h3>Say hello to compound interest.</h3>
+    <p>When your savings earn interest, and that interest also starts earning interest, your money can grow in a snowball-like way.</p>
+    <div class="note"><strong>A TINY EXAMPLE</strong>₹1,000 growing by 10% becomes ₹1,100. Another 10% growth makes it ₹1,210. This is an illustrative example, not a guaranteed return.</div>
+  </section>
+
+  <section class="page">
+    <div class="tag">05 — THE FUN CORNER</div>
+    <h2>A little curiosity quiz.</h2>
+    <div class="art">✨</div>
+    <h3>Which planet has the shortest day in our solar system?</h3>
+    <p>Take a guess before revealing the answer.</p>
+    <button onclick="document.getElementById('answer').style.display='block'">Reveal the answer</button>
+    <div id="answer" class="note"><strong>JUPITER!</strong>It completes one rotation in roughly 10 hours.</div>
+    <div class="note"><strong>UNTIL TOMORROW...</strong>Keep asking questions. Keep finding wonderful things.</div>
+  </section>
+
+  <div class="controls">
+    <button id="prev" onclick="move(-1)" disabled>← Previous</button>
+    <span id="counter">1 / 6</span>
+    <button id="next" onclick="move(1)">Next →</button>
+  </div>
+</main>
+
+<footer>MADE FOR THE CURIOUS · THE CURIOUS TIMES ✳</footer>
+
+<script>
+let current = 0;
+const pages = document.querySelectorAll('.page');
+
+function move(direction) {
+  pages[current].classList.remove('active');
+  current += direction;
+  pages[current].classList.add('active');
+
+  document.getElementById('counter').textContent =
+    (current + 1) + ' / ' + pages.length;
+
+  document.getElementById('prev').disabled = current === 0;
+  document.getElementById('next').disabled =
+    current === pages.length - 1;
+
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
