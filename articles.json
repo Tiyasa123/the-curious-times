@@ -1,63 +1,7 @@
 {
-  "edition_created": "2026-12-02T08:54:59.485715+00:00",
-  "total_stories": 59,
+  "edition_created": "2026-12-04T02:24:43.023085+00:00",
+  "total_stories": 57,
   "articles": [
-    {
-      "title": "DeepMind's Model for Cancer Therapies",
-      "description": "Article URL: https://deepmind.google/models/gemma/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50726701 Points: 3 # Comments: 0",
-      "link": "https://deepmind.google/models/gemma/cellgemma/",
-      "published": "Wed, 02 Dec 2026 08:41:23 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Chinese cuisine gains Unesco cultural heritage status",
-      "description": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
-      "link": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 08:23:26 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Ugandan music legend Jose Chameleone dies aged 47",
-      "description": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 07:54:45 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-      "description": "The man said he targeted the woman so that he would receive the death penalty.",
-      "link": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 07:19:41 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Minimal dark mode styles for Hacker News",
-      "description": "Article URL: https://antonz.org/hn-dark-mode/ Comments URL: https://news.ycombinator.com/item?id=50726147 Points: 11 # Comments: 1",
-      "link": "https://antonz.org/hn-dark-mode/",
-      "published": "Wed, 02 Dec 2026 07:16:12 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-      "description": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 07:15:18 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-      "description": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
-      "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-      "published": "Wed, 02 Dec 2026 07:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
     {
       "title": "Children prioritised for new hearts after NHS transplant policy criticised",
       "description": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
@@ -65,102 +9,6 @@
       "published": "Wed, 02 Dec 2026 06:02:03 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
-    },
-    {
-      "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
-      "description": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 05:55:50 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-      "description": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious […]",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-      "published": "Wed, 02 Dec 2026 05:05:00 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "description": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 05:04:02 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Shades of Autumn and Winter in Japan",
-      "description": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
-      "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-      "published": "Wed, 02 Dec 2026 05:01:00 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
-      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 04:45:43 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "description": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 04:40:45 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "description": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 04:17:13 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "TinyGo 0.45.0 Released",
-      "description": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0 Comments URL: https://news.ycombinator.com/item?id=50724771 Points: 137 # Comments: 14",
-      "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-      "published": "Wed, 02 Dec 2026 03:49:59 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "OpenMono: The open-source mono font",
-      "description": "Article URL: https://openmono.com/ Comments URL: https://news.ycombinator.com/item?id=50724381 Points: 151 # Comments: 50",
-      "link": "https://openmono.com/",
-      "published": "Wed, 02 Dec 2026 02:50:06 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Repository Is Maintained by the New Official Heretic Community",
-      "description": "Article URL: https://github.com/Vinay-Umrethe/heretic Comments URL: https://news.ycombinator.com/item?id=50724245 Points: 145 # Comments: 13",
-      "link": "https://github.com/Vinay-Umrethe/heretic",
-      "published": "Wed, 02 Dec 2026 02:30:49 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "description": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 185 # Comments: 105",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "published": "Wed, 02 Dec 2026 01:56:11 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Living It Up in Another World Until I Get Bored Anime's New Video Unveils Cast & Staff, January 7 Debut",
-      "description": "Anime's opening song \"G・U・M\" by BRIEMEN also revealed",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-02/living-it-up-in-another-world-until-i-get-bored-anime-new-video-unveils-cast-and-staff-january-7-/.244390",
-      "published": "Wed, 02 Dec 2026 01:37:07 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
     },
     {
       "title": "Thousands of one-year-olds invited for flu vaccine across England",
@@ -171,246 +19,6 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "India wants a bigger parliament – but who wins, who loses?",
-      "description": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 01:15:13 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Blue Box Manga Gets Live-Action Film in Winter 2027",
-      "description": "Live-action Cherry Magic! film's Hiroki Kazama directs film",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-02/blue-box-manga-gets-live-action-film-in-winter-2027/.244389",
-      "published": "Wed, 02 Dec 2026 00:56:38 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "description": "Article URL: https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/ Comments URL: https://news.ycombinator.com/item?id=50723511 Points: 245 # Comments: 175",
-      "link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-      "published": "Wed, 02 Dec 2026 00:52:21 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Could hackers take control of your car?",
-      "description": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 00:49:42 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "description": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
-      "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 00:23:36 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-      "description": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
-      "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 00:09:36 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "Finding your ISP router's credentials",
-      "description": "Article URL: https://xetera.dev/article/finding-your-isp-routers-credentials Comments URL: https://news.ycombinator.com/item?id=50723105 Points: 104 # Comments: 39",
-      "link": "https://xetera.dev/article/finding-your-isp-routers-credentials",
-      "published": "Wed, 02 Dec 2026 00:08:29 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "published": "Tue, 01 Dec 2026 23:45:58 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "description": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "published": "Tue, 01 Dec 2026 23:25:16 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-      "description": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
-      "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-      "published": "Tue, 01 Dec 2026 23:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Masaaki Yuasa's Anime Sketchbook Gets English Release on January 5",
-      "description": "Featuring 900 color sketches from director of Mind Game, The Tatami Galaxy, Devilman Crybaby, Inu-Oh",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/masaaki-yuasa-anime-sketchbook-gets-english-release-on-january-5/.244380",
-      "published": "Tue, 01 Dec 2026 22:45:52 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-      "description": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
-      "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 22:23:25 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "Shinkalion Franchise Gets Shinkalion Trads Net Anime",
-      "description": "Comedy debuts on December 11",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/shinkalion-franchise-gets-shinkalion-trads-net-anime/.244384",
-      "published": "Tue, 01 Dec 2026 22:19:50 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-      "description": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
-      "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-      "published": "Tue, 01 Dec 2026 21:34:28 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "description": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "published": "Tue, 01 Dec 2026 21:31:12 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "description": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "published": "Tue, 01 Dec 2026 21:21:29 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "published": "Tue, 01 Dec 2026 20:50:04 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Kirby and the World Beyond Game's New Trailer Reveals March 4 Launch",
-      "description": "3D Kirby game launches on Switch 2",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/kirby-and-the-world-beyond-game-new-trailer-reveals-march-4-launch/.244377",
-      "published": "Tue, 01 Dec 2026 20:05:57 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "description": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "published": "Tue, 01 Dec 2026 20:00:48 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Live-Action Voltron Film's Teaser Announces May 5 Debut",
-      "description": "Film featuring Henry Cavill, Sterling K Brown, Rita Ora debuts on Prime Video",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/live-action-voltron-film-teaser-announces-may-5-debut/.244376",
-      "published": "Tue, 01 Dec 2026 19:53:07 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "description": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 19:35:47 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "30th Detective Conan Film Reveals Title, April 16 Opening",
-      "description": "Detective Conan: The Two Great Detectives teases both Conan Edogawa, Shinichi Kudō",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/30th-detective-conan-film-reveals-title-april-16-opening/.244373",
-      "published": "Tue, 01 Dec 2026 19:33:58 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-      "description": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
-      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-      "published": "Tue, 01 Dec 2026 17:00:05 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Hubble Spots Sea of Stars",
-      "description": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
-      "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-      "published": "Tue, 01 Dec 2026 16:13:32 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "description": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
-      "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 13:54:09 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "Miracle Girls Manga Creator Nami Akimoto Dies at 58",
-      "description": "Akimoto's numerous other shōjo, josei titles include Ultra Cute , Miyo",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-01/miracle-girls-manga-creator-nami-akimoto-dies-at-58/.244369",
-      "published": "Tue, 01 Dec 2026 11:05:55 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 10:22:28 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-      "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 08:40:34 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-      "description": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-      "published": "Tue, 01 Dec 2026 05:05:00 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Nor’easter Churns Atlantic Waters",
-      "description": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-      "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-      "published": "Tue, 01 Dec 2026 05:00:00 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
       "title": "Vital pancreatic cancer drug supplies improve after shortage",
       "description": "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine.",
       "link": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
@@ -419,36 +27,316 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "Pharmacies get new powers to swap prescriptions during shortages",
-      "description": "If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 06:00:11 GMT",
-      "source": "BBC Health",
-      "category": "Health & Wellness"
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "description": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "published": "Thu, 03 Dec 2026 23:49:46 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
     },
     {
-      "title": "Should I get a flu vaccine now?",
-      "description": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 01:03:11 GMT",
-      "source": "BBC Health",
-      "category": "Health & Wellness"
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "description": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec... , https://archive.ph/6Yopp Comments URL: https://news.ycombinator.com/item?id=50753804 Points: 95 # Comments: 267",
+      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "published": "Thu, 03 Dec 2026 23:09:47 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
     },
     {
-      "title": "DWP cyber attack likely carried out using AI, says Burnham",
-      "description": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 18:23:03 GMT",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 23:02:31 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 22:51:27 GMT",
       "source": "BBC Technology",
       "category": "Technology & AI"
     },
     {
-      "title": "Hubble Studies Galaxy Similar to Milky Way",
-      "description": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
-      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-      "published": "Mon, 30 Nov 2026 16:16:57 +0000",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "description": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "published": "Thu, 03 Dec 2026 22:46:02 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 22:21:29 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "description": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "published": "Thu, 03 Dec 2026 22:10:01 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+      "description": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "published": "Thu, 03 Dec 2026 21:58:21 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+      "description": "Article URL: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer Comments URL: https://news.ycombinator.com/item?id=50752914 Points: 30 # Comments: 23",
+      "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+      "published": "Thu, 03 Dec 2026 21:45:42 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "description": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 222 # Comments: 149",
+      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "published": "Thu, 03 Dec 2026 21:41:18 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Honeypots that hack the hacking agent back",
+      "description": "Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 39 # Comments: 10",
+      "link": "https://github.com/NebuSec/ArtexPot",
+      "published": "Thu, 03 Dec 2026 21:20:34 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "description": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
+      "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "published": "Thu, 03 Dec 2026 21:14:28 +0000",
       "source": "NASA",
       "category": "Science & Discoveries"
+    },
+    {
+      "title": "Izumi Takemoto's Kuru Hi mo Neko Meewaku Manga Gets TV Anime Next Spring",
+      "description": "Apocalypse Hotel designer's manga about college student & sentient cats from future",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-03/izumi-takemoto-kuru-hi-mo-neko-meewaku-manga-gets-tv-anime-next-spring/.244449",
+      "published": "Thu, 03 Dec 2026 20:26:10 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "description": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+      "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+      "published": "Thu, 03 Dec 2026 19:27:00 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "description": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 19:10:57 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Doom Breaker Action Fantasy Webtoon Gets Anime in 2027",
+      "description": "Gō Kurosaki directs series at Sublimation; video game adaptation also announced",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435",
+      "published": "Thu, 03 Dec 2026 19:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "China seeks to regulate relationships between humans and robots",
+      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 18:53:03 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+      "description": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
+      "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+      "published": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "description": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+      "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 17:49:22 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "What is the threat to online security and how worried should we be?",
+      "description": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 17:33:59 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "I Am Artemis: Patricia Ortiz",
+      "description": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
+      "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+      "published": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Astronaut Installs IROSA",
+      "description": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
+      "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+      "published": "Thu, 03 Dec 2026 15:40:36 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 14:55:41 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Firefly Wedding's Oreco Tachibana's New Manga Launches in December",
+      "description": "Ikusaotome to Ryūtei debuts on Manga ONE on December 14",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-03/firefly-wedding-oreco-tachibana-new-manga-launches-in-december/.244422",
+      "published": "Thu, 03 Dec 2026 14:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "description": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 13:51:18 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Men of the Harem Live-Action Series Set for 2027 Netflix Release",
+      "description": "Suzy was first reported to be considering the lead role of Latil, the female lead.",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-03/men-of-the-harem-live-action-series-set-for-2027-netflix-release/.244392",
+      "published": "Thu, 03 Dec 2026 13:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Webtoon-Based Live-Action Series Study Group Season 2 Set for 2027 Release",
+      "description": "Study Group follows martial arts expert who hides his abilities to focus on getting good grades",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-03/webtoon-based-live-action-series-study-group-season-2-set-for-2027-release/.244393",
+      "published": "Thu, 03 Dec 2026 12:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Got the winter itch? Here's why - and how to treat it",
+      "description": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 11:22:38 GMT",
+      "source": "BBC Health",
+      "category": "Health & Wellness"
+    },
+    {
+      "title": "Dark Gathering Season 2 Casts Kōji Yusa",
+      "description": "Yusa plays Kyūsaku Tamamura in series premiering next year",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-03/dark-gathering-season-2-casts-koji-yusa/.244446",
+      "published": "Thu, 03 Dec 2026 11:22:02 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Matcha Made in Heaven Manga Resumes Serialization on December 28",
+      "description": "Manga went on hiatus in December 2025 due to author Umebachi Yamanaka's maternity leave",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-03/matcha-made-in-heaven-manga-resumes-serialization-on-december-28/.244359",
+      "published": "Thu, 03 Dec 2026 11:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "30th Detective Conan Film's Teaser Hints Return to Fateful Tropical Land",
+      "description": "Detective Conan: The Two Great Detectives teases both Conan Edogawa, Shinichi Kudō",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-03/30th-detective-conan-film-teaser-hints-return-to-fateful-tropical-land/.244445",
+      "published": "Thu, 03 Dec 2026 11:03:39 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Early flu surge sees record number of patients in hospital for this time of year",
+      "description": "Flu season has started earlier this year, with 3,800 flu patients taking up a hospital bed every night of last week in England.",
+      "link": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 10:39:32 GMT",
+      "source": "BBC Health",
+      "category": "Health & Wellness"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+      "description": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+      "published": "Thu, 03 Dec 2026 07:56:43 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 07:12:58 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+      "description": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "published": "Thu, 03 Dec 2026 07:12:31 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+      "description": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+      "published": "Thu, 03 Dec 2026 05:05:00 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "description": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 00:52:38 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "description": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+      "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 00:31:07 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
     },
     {
       "title": "Pedro Pascal speaks of grief about his mother's death",
@@ -467,12 +355,108 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "What's behind the surge in severe flu cases?",
-      "description": "A surge in severe cases of flu has prompted health officials in England to urge those most at risk to get vaccinated as soon as possible.",
-      "link": "https://www.bbc.co.uk/news/videos/cwq6e8pez0j7o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 13:23:13 GMT",
+      "title": "Number of billionaires hits record high, report says",
+      "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 01:51:56 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 01:41:18 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+      "description": "Article URL: https://ctlogs.dev/ Comments URL: https://news.ycombinator.com/item?id=50754944 Points: 8 # Comments: 0",
+      "link": "https://ctlogs.dev/",
+      "published": "Fri, 04 Dec 2026 01:05:36 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "description": "Article URL: https://drawsolve.com/blog/building-with-ai Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 61 # Comments: 44",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "published": "Fri, 04 Dec 2026 00:55:48 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+      "description": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
+      "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 00:42:54 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
+    },
+    {
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "description": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "published": "Fri, 04 Dec 2026 00:38:56 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "description": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "published": "Fri, 04 Dec 2026 00:35:52 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "The post-quantum right answers for December 2026",
+      "description": "Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50754649 Points: 10 # Comments: 5",
+      "link": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "published": "Fri, 04 Dec 2026 00:33:40 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Personal Finance in Claude",
+      "description": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 59 # Comments: 84",
+      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "published": "Fri, 04 Dec 2026 00:23:05 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "New York City to ban fast e-bikes after fatal crashes",
+      "description": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 00:19:25 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Why people see totally different social media comments",
+      "description": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 00:14:54 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "description": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "published": "Fri, 04 Dec 2026 00:14:12 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+      "description": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+      "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 00:09:49 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
     }
   ]
 }
