@@ -1,220 +1,356 @@
 {
-  "edition_created": "2026-12-08T12:12:59.671695+00:00",
-  "total_stories": 59,
+  "edition_created": "2026-12-09T13:23:03.351178+00:00",
+  "total_stories": 50,
   "articles": [
     {
-      "title": "Children prioritised for new hearts after NHS transplant policy criticised",
-      "description": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 06:02:03 GMT",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "description": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 13:09:45 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 13:08:04 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 12:49:43 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+      "description": "Spotify is proposing structural changes that may impact 250 roles next year",
+      "link": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+      "published": "Wed, 09 Dec 2026 12:15:01 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "description": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "L&G confirms it will lose more than 300 staff",
+      "description": "The latest announcement is part of the company's job cuts plan unveiled in September.",
+      "link": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 11:17:27 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "description": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 11:01:36 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Burnham to hold cross-party talks on social care ahead of review",
+      "description": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 10:55:20 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
     },
     {
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 12:08:51 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "description": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 12:00:20 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "description": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 11:35:44 GMT",
+      "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+      "description": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 10:44:41 GMT",
       "source": "BBC Technology",
       "category": "Technology & AI"
     },
     {
-      "title": "'Knock louder!' - Parcel delivery firms face stricter rules",
-      "description": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 11:34:47 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "description": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 11:15:45 GMT",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 10:33:42 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "India to release bulk whisky held in trade tariff row",
-      "description": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 11:13:22 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "description": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "published": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Move other lithium-ion. Thermal batteries are heating up.",
-      "description": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.",
-      "link": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
-      "published": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "description": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 10:17:17 GMT",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "description": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 10:23:58 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "Seven key questions about the UK's social media ban for under-16s",
-      "description": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 09:59:39 GMT",
-      "source": "BBC Technology",
+      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+      "description": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
+      "link": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+      "published": "Wed, 09 Dec 2026 10:00:00 +0000",
+      "source": "TechCrunch",
       "category": "Technology & AI"
     },
     {
-      "title": "Ten years ago I asked HN for help",
-      "description": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly applied to jobs in fields where I wanted to work, and within a couple of months I was applying to anything that would take me. I had a few offers early on, maintenance jobs in Java and PHP paying aroun",
-      "link": "https://news.ycombinator.com/item?id=50805617",
-      "published": "Tue, 08 Dec 2026 08:17:34 +0000",
+      "title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "description": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+      "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 09:57:07 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "We Are All Playable Characters",
+      "description": "Article URL: https://asteriskmag.com/issues/16/we-are-all-playable-characters Comments URL: https://news.ycombinator.com/item?id=50820041 Points: 31 # Comments: 24",
+      "link": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+      "published": "Wed, 09 Dec 2026 08:25:08 +0000",
       "source": "Hacker News",
       "category": "Internet Discoveries"
     },
     {
-      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-      "description": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex […]",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-      "published": "Tue, 08 Dec 2026 08:16:43 +0000",
+      "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+      "description": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 07:34:38 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "description": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html Comments URL: https://news.ycombinator.com/item?id=50819142 Points: 90 # Comments: 20",
+      "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "published": "Wed, 09 Dec 2026 06:28:47 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "description": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 06:25:30 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "description": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 05:54:58 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "description": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://news.ycombinator.com/item?id=50818663 Points: 220 # Comments: 97",
+      "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "published": "Wed, 09 Dec 2026 05:08:06 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "description": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view […]",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "published": "Wed, 09 Dec 2026 05:05:00 +0000",
       "source": "NASA",
       "category": "Science & Discoveries"
     },
     {
-      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-      "description": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 08:09:19 GMT",
-      "source": "BBC World",
-      "category": "World"
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "description": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+      "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "published": "Wed, 09 Dec 2026 05:01:00 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
     },
     {
-      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-      "description": "Article URL: https://carol-lyh.github.io/Jeveration/ Comments URL: https://news.ycombinator.com/item?id=50805459 Points: 62 # Comments: 10",
-      "link": "https://carol-lyh.github.io/Jeveration/",
-      "published": "Tue, 08 Dec 2026 07:54:20 +0000",
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "description": "Article URL: https://daemonless.io/ Comments URL: https://news.ycombinator.com/item?id=50818260 Points: 74 # Comments: 6",
+      "link": "https://daemonless.io/",
+      "published": "Wed, 09 Dec 2026 04:05:02 +0000",
       "source": "Hacker News",
       "category": "Internet Discoveries"
     },
     {
-      "title": "Asked coding agents to record the problems while working, they recorded nothing",
-      "description": "Article URL: https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ Comments URL: https://news.ycombinator.com/item?id=50805448 Points: 16 # Comments: 2",
-      "link": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
-      "published": "Tue, 08 Dec 2026 07:52:09 +0000",
+      "title": "Building a networking switch ASIC chip",
+      "description": "Article URL: https://essenceia.github.io/projects/expresso/ Comments URL: https://news.ycombinator.com/item?id=50818230 Points: 100 # Comments: 10",
+      "link": "https://essenceia.github.io/projects/expresso/",
+      "published": "Wed, 09 Dec 2026 03:59:54 +0000",
       "source": "Hacker News",
       "category": "Internet Discoveries"
     },
     {
-      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-      "description": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593 Comments URL: https://news.ycombinator.com/item?id=50805124 Points: 0 # Comments: 0",
-      "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-      "published": "Tue, 08 Dec 2026 07:00:38 +0000",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "description": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 464 # Comments: 129",
+      "link": "https://github.com/google/anneal",
+      "published": "Wed, 09 Dec 2026 03:30:24 +0000",
       "source": "Hacker News",
       "category": "Internet Discoveries"
     },
     {
-      "title": "Josemaru Short Anime's New Video Reveals Theme Song",
-      "description": "Title character Josemaru performs theme song \"Hatarakitakunai\"",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/josemaru-short-anime-new-video-reveals-theme-song/.244587",
-      "published": "Tue, 08 Dec 2026 05:55:54 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "description": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, […]",
+      "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "published": "Wed, 09 Dec 2026 02:03:37 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
     },
     {
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 05:53:15 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Shangri-La Frontier Season 3's Main Promo Video Unveils Theme Songs",
-      "description": "Porno Graffitti performs opening song, HALVES perform ending song for January 10 anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/shangri-la-frontier-season-3-main-promo-video-unveils-theme-songs/.244588",
-      "published": "Tue, 08 Dec 2026 05:41:02 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Kanon, Air, Clannad, Heaven Burns Red's Jun Maeda Dies at 51",
-      "description": "Maeda diagnosed with pharyngeal cancer, went on palliative care in October",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/kanon-air-clannad-heaven-burns-red-jun-maeda-dies-at-51/.244586",
-      "published": "Tue, 08 Dec 2026 04:55:54 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "North Koreans told to use app to donate for warships",
-      "description": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 04:19:33 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Spirit Circle TV Anime's 2nd Trailer Reveals More Cast & Staff, December 27 Debut",
-      "description": "Hiromu Mineta, Shōmaru Zōza, Kana Asumi, Rina Honnizumi join anime's cast",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/spirit-circle-tv-anime-2nd-trailer-reveals-more-cast-and-staff-december-27-debut/.244585",
-      "published": "Tue, 08 Dec 2026 04:09:49 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
-      "description": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
-      "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 02:05:35 GMT",
+      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
+      "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 00:00:11 GMT",
       "source": "BBC Business",
       "category": "Business & Startups"
     },
     {
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "description": "Article URL: https://zhoujingyu.com/nedo/ Comments URL: https://news.ycombinator.com/item?id=50803387 Points: 131 # Comments: 16",
-      "link": "https://zhoujingyu.com/nedo/",
-      "published": "Tue, 08 Dec 2026 02:03:23 +0000",
+      "title": "A resurgence for the soap that grows on trees",
+      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 00:00:08 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "description": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "published": "Tue, 08 Dec 2026 23:06:51 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "description": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "published": "Tue, 08 Dec 2026 22:54:27 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "description": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
+      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "published": "Tue, 08 Dec 2026 22:09:10 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "December 2026 Satellite Puzzler",
+      "description": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "published": "Tue, 08 Dec 2026 22:08:54 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Vevo is shutting down in 2027",
+      "description": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "published": "Tue, 08 Dec 2026 21:26:35 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "description": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+      "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "published": "Tue, 08 Dec 2026 21:20:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "description": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
+      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "published": "Tue, 08 Dec 2026 21:00:31 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "description": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 215 # Comments: 65",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "published": "Tue, 08 Dec 2026 20:39:37 +0000",
       "source": "Hacker News",
       "category": "Internet Discoveries"
     },
     {
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "description": "Article URL: https://mrbruh.com/zoom/ Comments URL: https://news.ycombinator.com/item?id=50803168 Points: 230 # Comments: 38",
-      "link": "https://mrbruh.com/zoom/",
-      "published": "Tue, 08 Dec 2026 01:32:55 +0000",
+      "title": "On Czech Cubist architecture",
+      "description": "Article URL: https://newcriterion.com/article/czech-please/ Comments URL: https://news.ycombinator.com/item?id=50813949 Points: 21 # Comments: 3",
+      "link": "https://newcriterion.com/article/czech-please/",
+      "published": "Tue, 08 Dec 2026 20:18:14 +0000",
       "source": "Hacker News",
       "category": "Internet Discoveries"
     },
     {
-      "title": "More than 10,000 homes built on flood-risk land this year",
-      "description": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
-      "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 01:30:12 GMT",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 18:58:15 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "description": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "published": "Tue, 08 Dec 2026 18:04:11 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "description": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
+      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "published": "Tue, 08 Dec 2026 18:00:51 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "description": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
+      "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 17:14:28 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Far right takes power in German state for first time since World War Two",
+      "description": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 16:56:50 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+      "description": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 13:37:16 GMT",
       "source": "BBC Business",
       "category": "Business & Startups"
     },
@@ -227,36 +363,12 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "Suzusuke's The One-Eyed, One-Armed, One-Legged Sorcerer Novels Has Anime in the Works",
-      "description": "Novel about boy with missing limbs who turns to a powerful mage launched in 2021",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/suzusuke-the-one-eyed-one-armed-one-legged-sorcerer-novels-has-anime-in-the-works/.244578",
-      "published": "Tue, 08 Dec 2026 00:23:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
       "title": "Got the winter itch? Here's why - and how to treat it",
       "description": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
       "link": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 11:22:38 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
-    },
-    {
-      "title": "Early flu surge sees record number of patients in hospital for this time of year",
-      "description": "Flu season has started earlier this year, with 3,800 flu patients taking up a hospital bed every night of last week in England.",
-      "link": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 10:39:32 GMT",
-      "source": "BBC Health",
-      "category": "Health & Wellness"
-    },
-    {
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "description": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 10:17:43 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
     },
     {
       "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
@@ -267,174 +379,6 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "Beyond the Theorem Economy",
-      "description": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles. In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why, with",
-      "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-      "published": "Mon, 07 Dec 2026 23:56:19 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "published": "Mon, 07 Dec 2026 23:21:34 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "NASA’s Roman Space Telescope First Images Revealed",
-      "description": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
-      "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-      "published": "Mon, 07 Dec 2026 23:12:16 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Social media to be banned for under-16s from May",
-      "description": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 22:30:03 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Magical Buffs Anime's Video Unveils More Cast, Ending Song, Early Netflix Debut Details",
-      "description": "Iori Noguchi, Asuna Tomari, Aimi Ozawa join cast; Mori Calliope performs ending song \"revive\"",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/magical-buffs-anime-video-unveils-more-cast-ending-song-early-netflix-debut-details/.244576",
-      "published": "Mon, 07 Dec 2026 22:20:15 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-      "description": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
-      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "published": "Mon, 07 Dec 2026 21:52:18 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Gachiakuta Anime's New Season 2 Video Confirms 2027 Debut",
-      "description": "Anime's 1st season debuted in July 2025",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/gachiakuta-anime-new-season-2-video-confirms-2027-debut/.244574",
-      "published": "Mon, 07 Dec 2026 21:42:40 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "description": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 21:42:06 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Live-Action My Noisy Roommate Series Reveals Main Cast, January 24 Debut",
-      "description": "Sōsuke Ogata, ICEx's Ryūto Yamamoto play Nijio Yūki, Osuke Kuroe",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/live-action-my-noisy-roommate-series-reveals-main-cast-january-24-debut/.244572",
-      "published": "Mon, 07 Dec 2026 21:39:09 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "published": "Mon, 07 Dec 2026 21:23:35 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "description": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 21:16:30 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "description": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
-      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "published": "Mon, 07 Dec 2026 20:37:09 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "description": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-      "published": "Mon, 07 Dec 2026 20:36:30 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "description": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-      "published": "Mon, 07 Dec 2026 20:36:13 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-      "description": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-      "published": "Mon, 07 Dec 2026 20:34:40 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-      "description": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-      "published": "Mon, 07 Dec 2026 20:32:40 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-      "description": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-      "published": "Mon, 07 Dec 2026 20:31:28 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "description": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "published": "Mon, 07 Dec 2026 20:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-      "description": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
-      "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-      "published": "Mon, 07 Dec 2026 19:56:22 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "description": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
-      "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-      "published": "Mon, 07 Dec 2026 18:39:09 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "description": "A combination of the two companies would have marked one of the largest mergers in history.",
-      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 14:50:45 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
       "title": "Nigeria declared free of Ebola after 42-day monitoring period",
       "description": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
       "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
@@ -443,28 +387,12 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "description": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 10:47:52 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
       "title": "Hospitals given two years to eradicate corridor care",
       "description": "Health secretary brings forward deadline to end practice of treating patients in makeshift areas.",
       "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 09:20:26 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
-    },
-    {
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "description": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 00:28:13 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
     },
     {
       "title": "Your go-to hangover food could be making you feel worse - four swaps to try instead",
