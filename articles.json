@@ -1,406 +1,486 @@
 {
-  "edition_created": "2026-12-09T13:23:03.351178+00:00",
-  "total_stories": 50,
+  "edition_created": "2026-12-11T16:57:51.647000+00:00",
+  "total_stories": 60,
   "articles": [
     {
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "description": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-      "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 13:09:45 GMT",
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "description": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+      "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "published": "Thu, 10 Dec 2026 23:08:36 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "description": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+      "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+      "published": "Thu, 10 Dec 2026 22:56:36 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "description": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 19:28:58 GMT",
       "source": "BBC Technology",
       "category": "Technology & AI"
     },
     {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 13:08:04 GMT",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "description": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 18:01:01 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 12:49:43 GMT",
+      "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+      "description": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 16:15:03 GMT",
+      "source": "BBC Health",
+      "category": "Health & Wellness"
+    },
+    {
+      "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
+      "description": "The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.",
+      "link": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 14:31:08 GMT",
+      "source": "BBC Health",
+      "category": "Health & Wellness"
+    },
+    {
+      "title": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
+      "description": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 12:03:26 GMT",
+      "source": "BBC Health",
+      "category": "Health & Wellness"
+    },
+    {
+      "title": "Indian state races to fight spread of deadly Nipah virus",
+      "description": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 07:08:53 GMT",
+      "source": "BBC Health",
+      "category": "Health & Wellness"
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+      "description": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 8 # Comments: 2",
+      "link": "https://twitter.com/jcenters/status/2131159012800626885",
+      "published": "Fri, 11 Dec 2026 16:36:22 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Gumtree Data Security Incident",
+      "description": "Article URL: https://www.gumtree.com/info/safety/protecting-users/ Comments URL: https://news.ycombinator.com/item?id=50855316 Points: 4 # Comments: 1",
+      "link": "https://www.gumtree.com/info/safety/protecting-users/",
+      "published": "Fri, 11 Dec 2026 16:31:13 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Jet Engine Interactive Simulator",
+      "description": "BEGINNER’S GUIDE TO AERONAUTICS Jet Engine Interactive Simulator With this simulation you can investigate how a jet (or turbine) engine produces thrust by interactively changing the values of different engine parameters. General Instructions This program is designed to be interactive, so you have to work with the program. There are several different types of widgets that you use […]",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/jet-engine-interactive/",
+      "published": "Fri, 11 Dec 2026 16:29:29 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 16:28:31 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Wind Tunnel Wing Test Interactive",
+      "description": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Wing Test Interactive With this simulation you can investigate the design of a wind tunnel model by changing the geometry of a representative wing model. General Instructions This program is designed to be interactive, so you have to work with the program. There are a variety of choices which […]",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-wing-test-interactive/",
+      "published": "Fri, 11 Dec 2026 16:27:33 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Propeller Propulsion",
+      "description": "BEGINNER’S GUIDE TO AERONAUTICS Propeller Propulsion Figure 1 showcases the use of propellers on the P-51 Mustang, a World War II-era fighter-bomber that gained a reputation as an incredibly effective aircraft in combat. An internal combustion engine powers the propeller that moves the Mustang through the air, although later aircraft would use jet engines to […]",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-propulsion/",
+      "published": "Fri, 11 Dec 2026 16:24:53 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "General Thrust Equation",
+      "description": "BEGINNER’S GUIDE TO AERONAUTICS General Thrust Equation How is Thrust Generated? Thrust is a mechanical force which is generated through the reaction of accelerating a mass of gas, as explained by Newton’s third law of motion. A gas or working fluid is accelerated to the rear and the engine and rocket are accelerated in the opposite direction. To accelerate the gas, we need […]",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gen-thrust-equation/",
+      "published": "Fri, 11 Dec 2026 16:24:02 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Turbofan Thrust",
+      "description": "BEGINNER’S GUIDE TO AERONAUTICS Turbofan Thrust A turbofan engine is the most modern variation of the basic gas turbine engine. As with other gas turbines, there is a core engine, whose parts and operation are discussed on a separate page. In the turbofan engine, the core engine is surrounded by a fan in the front […]",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-thrust/",
+      "published": "Fri, 11 Dec 2026 16:23:25 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Turboprop Thrust",
+      "description": "BEGINNER’S GUIDE TO AERONAUTICS Turboprop Thrust There are two main parts to a turboprop propulsion system, the core engine and the propeller. The core is very similar to a basic turbojet having a compressor, burner, and turbine. However, at the exit of the main turbine the hot exhaust gas is passed through an additional turbine, […]",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turboprop-thrust/",
+      "published": "Fri, 11 Dec 2026 16:23:10 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "description": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 16:21:44 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Types of Gas Turbines",
+      "description": "BEGINNER’S GUIDE TO AERONAUTICS Types of Gas Turbines To move an airplane through the air, we have to use some kind of propulsion system to generate thrust. The most widely used form of propulsion system for modern aircraft is the gas turbine engine. Turbine engines come in a variety of forms. Engine Types This page […]",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-gas-turbines/",
+      "published": "Fri, 11 Dec 2026 16:21:42 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Turbojet Engine",
+      "description": "BEGINNER’S GUIDE TO AERONAUTICS Turbojet Engine Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and simplest type of gas turbine is the turbojet. How does a turbojet work? Engine Parts On this page we show a computer animation of a turbojet engine. The […]",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbojet-engine/",
+      "published": "Fri, 11 Dec 2026 16:21:27 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "description": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "published": "Fri, 11 Dec 2026 16:05:06 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "description": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
+      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 16:02:35 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "description": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "published": "Fri, 11 Dec 2026 15:59:27 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
+      "description": "Article URL: https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/ Comments URL: https://news.ycombinator.com/item?id=50854844 Points: 21 # Comments: 3",
+      "link": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
+      "published": "Fri, 11 Dec 2026 15:58:02 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Ask HN: Technical Books for Learning AI?",
+      "description": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 35 # Comments: 39",
+      "link": "https://news.ycombinator.com/item?id=50854831",
+      "published": "Fri, 11 Dec 2026 15:57:15 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
+      "description": "Article URL: https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/ Comments URL: https://news.ycombinator.com/item?id=50854826 Points: 8 # Comments: 2",
+      "link": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
+      "published": "Fri, 11 Dec 2026 15:56:55 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Stop the STOP CSAM Act",
+      "description": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 324 # Comments: 73",
+      "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "published": "Fri, 11 Dec 2026 15:49:40 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "description": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 15:11:21 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "Spotify lays off 400 people as part of broad restructuring exercise",
-      "description": "Spotify is proposing structural changes that may impact 250 roles next year",
-      "link": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
-      "published": "Wed, 09 Dec 2026 12:15:01 +0000",
-      "source": "TechCrunch",
+      "title": "Radius",
+      "description": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 132 # Comments: 89",
+      "link": "https://earendil.com/posts/radius/",
+      "published": "Fri, 11 Dec 2026 14:57:28 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "description": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 14:22:47 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "description": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 13:53:36 GMT",
+      "source": "BBC Technology",
       "category": "Technology & AI"
     },
     {
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "description": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
-      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "L&G confirms it will lose more than 300 staff",
-      "description": "The latest announcement is part of the company's job cuts plan unveiled in September.",
-      "link": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 11:17:27 GMT",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "description": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 13:47:05 GMT",
       "source": "BBC Business",
       "category": "Business & Startups"
     },
     {
-      "title": "TikTok first company to be fined under Australia's social media ban",
-      "description": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 11:01:36 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Burnham to hold cross-party talks on social care ahead of review",
-      "description": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 10:55:20 GMT",
-      "source": "BBC Health",
-      "category": "Health & Wellness"
-    },
-    {
-      "title": "Hacking suspects face online curbs in UK cyber crime action plan",
-      "description": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
-      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 10:44:41 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 10:33:42 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "description": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 10:23:58 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
-      "description": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
-      "link": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
-      "published": "Wed, 09 Dec 2026 10:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Ferrari boss says controversial EV was launched in wrong colour",
-      "description": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
-      "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 09:57:07 GMT",
+      "title": "NHS contract with Palantir to cost three times original estimate",
+      "description": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+      "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 13:44:53 GMT",
       "source": "BBC Business",
       "category": "Business & Startups"
     },
     {
-      "title": "We Are All Playable Characters",
-      "description": "Article URL: https://asteriskmag.com/issues/16/we-are-all-playable-characters Comments URL: https://news.ycombinator.com/item?id=50820041 Points: 31 # Comments: 24",
-      "link": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
-      "published": "Wed, 09 Dec 2026 08:25:08 +0000",
+      "title": "HashiCorp hasn't updated about the breach since 44 hours",
+      "description": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 152 # Comments: 49",
+      "link": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+      "published": "Fri, 11 Dec 2026 13:44:03 +0000",
       "source": "Hacker News",
       "category": "Internet Discoveries"
     },
     {
-      "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-      "description": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 07:34:38 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "description": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html Comments URL: https://news.ycombinator.com/item?id=50819142 Points: 90 # Comments: 20",
-      "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "published": "Wed, 09 Dec 2026 06:28:47 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-      "description": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-      "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 06:25:30 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "description": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 05:54:58 GMT",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "description": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 12:32:25 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "description": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://news.ycombinator.com/item?id=50818663 Points: 220 # Comments: 97",
-      "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "published": "Wed, 09 Dec 2026 05:08:06 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-      "description": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view […]",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-      "published": "Wed, 09 Dec 2026 05:05:00 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Hunting for Hidden Fires in the Amazon",
-      "description": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
-      "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-      "published": "Wed, 09 Dec 2026 05:01:00 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "description": "Article URL: https://daemonless.io/ Comments URL: https://news.ycombinator.com/item?id=50818260 Points: 74 # Comments: 6",
-      "link": "https://daemonless.io/",
-      "published": "Wed, 09 Dec 2026 04:05:02 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Building a networking switch ASIC chip",
-      "description": "Article URL: https://essenceia.github.io/projects/expresso/ Comments URL: https://news.ycombinator.com/item?id=50818230 Points: 100 # Comments: 10",
-      "link": "https://essenceia.github.io/projects/expresso/",
-      "published": "Wed, 09 Dec 2026 03:59:54 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "description": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 464 # Comments: 129",
-      "link": "https://github.com/google/anneal",
-      "published": "Wed, 09 Dec 2026 03:30:24 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-      "description": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, […]",
-      "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-      "published": "Wed, 09 Dec 2026 02:03:37 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
-      "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 00:00:11 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "A resurgence for the soap that grows on trees",
-      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 00:00:08 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "description": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-      "published": "Tue, 08 Dec 2026 23:54:44 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "published": "Tue, 08 Dec 2026 23:06:51 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "description": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-      "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "published": "Tue, 08 Dec 2026 22:54:27 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-      "description": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
-      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-      "published": "Tue, 08 Dec 2026 22:09:10 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "December 2026 Satellite Puzzler",
-      "description": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
-      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-      "published": "Tue, 08 Dec 2026 22:08:54 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Vevo is shutting down in 2027",
-      "description": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
-      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-      "published": "Tue, 08 Dec 2026 21:26:35 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
-      "description": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
-      "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
-      "published": "Tue, 08 Dec 2026 21:20:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "NASA Selects First Vendors for Space Weather Constellation",
-      "description": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
-      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-      "published": "Tue, 08 Dec 2026 21:00:31 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "description": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 215 # Comments: 65",
-      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "published": "Tue, 08 Dec 2026 20:39:37 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "On Czech Cubist architecture",
-      "description": "Article URL: https://newcriterion.com/article/czech-please/ Comments URL: https://news.ycombinator.com/item?id=50813949 Points: 21 # Comments: 3",
-      "link": "https://newcriterion.com/article/czech-please/",
-      "published": "Tue, 08 Dec 2026 20:18:14 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 18:58:15 GMT",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 11:40:39 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "description": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
-      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-      "published": "Tue, 08 Dec 2026 18:04:11 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-      "description": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
-      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-      "published": "Tue, 08 Dec 2026 18:00:51 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 11:15:53 GMT",
       "source": "BBC Technology",
       "category": "Technology & AI"
     },
     {
-      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
-      "description": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
-      "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 17:14:28 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
+      "title": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
+      "description": "Yoko Hikasa, Ryōtarō Okiayu, Tomokazu Sugita join cast",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
+      "published": "Fri, 11 Dec 2026 10:42:09 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
     },
     {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "description": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 16:56:50 GMT",
-      "source": "BBC World",
-      "category": "World"
+      "title": "Yamishibai: Japanese Ghost Stories Anime Gets 18th Season, PC Game in January",
+      "description": "The staff of the Yamishibai: Japanese Ghost Stories television anime announced on Friday that the anime is receiving an 18th season which will air on the...",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/yamishibai-japanese-ghost-stories-anime-gets-18th-season-pc-game-in-january/.244700",
+      "published": "Fri, 11 Dec 2026 10:08:55 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
     },
     {
-      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-      "description": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 13:37:16 GMT",
+      "title": "UK economy stalls in October but overall growth robust",
+      "description": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 10:07:51 GMT",
       "source": "BBC Business",
       "category": "Business & Startups"
     },
     {
-      "title": "Allow scientists to experiment on more advanced embryos, says major report",
-      "description": "Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say.",
-      "link": "https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 00:28:25 GMT",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "description": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 08:02:42 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "description": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "description": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+      "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "published": "Fri, 11 Dec 2026 06:13:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
+      "description": "Leo Ieiri, RIM perform opening, ending songs",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
+      "published": "Fri, 11 Dec 2026 06:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song",
+      "description": "Norl Fanya, Estel, Shisuha Alvy perform ending theme",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/gacha-girls-corps-tv-anime-unveils-2nd-promo-video-ending-song/.244694",
+      "published": "Fri, 11 Dec 2026 05:07:34 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "description": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 04:44:15 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027",
+      "description": "Kazuki Ura, Yuichi Nakamura star in comedy about Santa for naughty kids from Liden Films",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
+      "published": "Fri, 11 Dec 2026 04:27:49 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Resident Evil Requiem Game DLC 'Echoes of Spencer' Revealed for Release on March 19",
+      "description": "Resident Evil Requiem Anniversary Edition to include 'Echoes of Spencer' DLC, collab costumes, bonus videos, more extras",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/resident-evil-requiem-game-dlc-echoes-of-spencer-revealed-for-release-on-march-19/.244682",
+      "published": "Fri, 11 Dec 2026 04:23:18 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 04:17:38 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "A Reincarnated Witch Spells Doom Manga Gets TV Anime in 2027",
+      "description": "Atelier Peuplier animates Tail Yuzuhara's story of girl reincarnated with only destructive spells",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
+      "published": "Fri, 11 Dec 2026 04:00:47 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time Wins Best Art Direction at The Game Awards 2026",
+      "description": "Pokémon Pokopia wins 2 awards, Marvel Tōkon: Fighting Souls wins Best Fighting Game",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/the-legend-of-zelda-ocarina-of-time-wins-best-art-direction-at-the-game-awards-2026/.244665",
+      "published": "Fri, 11 Dec 2026 02:40:43 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+      "description": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 01:34:21 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "I was in excruciating pain for years but doctors asked if it was all in my head",
+      "description": "Beth Smith shares her story of battling to get a diagnosis for her symptoms of pain, fatigue and facial redness.",
+      "link": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 01:21:52 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
     },
     {
-      "title": "Got the winter itch? Here's why - and how to treat it",
-      "description": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
-      "link": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 11:22:38 GMT",
+      "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+      "description": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
+      "link": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 01:04:29 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
     },
     {
-      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-      "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 08:53:14 GMT",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "description": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "published": "Fri, 11 Dec 2026 00:55:42 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "description": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 00:42:04 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Professional footballers face 'double the risk' of motor neurone disease",
+      "description": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
+      "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 00:18:04 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
     },
     {
-      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
-      "description": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
-      "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 11:52:50 GMT",
-      "source": "BBC Health",
-      "category": "Health & Wellness"
+      "title": "Why packaging is becoming collectable",
+      "description": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 00:02:31 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
     },
     {
-      "title": "Hospitals given two years to eradicate corridor care",
-      "description": "Health secretary brings forward deadline to end practice of treating patients in makeshift areas.",
-      "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 09:20:26 GMT",
-      "source": "BBC Health",
-      "category": "Health & Wellness"
-    },
-    {
-      "title": "Your go-to hangover food could be making you feel worse - four swaps to try instead",
-      "description": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
-      "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 14:15:13 GMT",
-      "source": "BBC Health",
-      "category": "Health & Wellness"
+      "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+      "description": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 00:01:36 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
     }
   ]
 }
