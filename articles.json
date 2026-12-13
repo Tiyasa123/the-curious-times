@@ -1,6 +1,6 @@
 {
-  "edition_created": "2026-12-12T15:57:26.074319+00:00",
-  "total_stories": 59,
+  "edition_created": "2026-12-13T14:52:31.796731+00:00",
+  "total_stories": 62,
   "articles": [
     {
       "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
@@ -27,146 +27,314 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "Serbia explosion survivor describes waking to screams as blasts rocked homes",
-      "description": "More than 1,600 people have been injured, and at least 11 killed, in the blasts at the explosives factory, emergency services say.",
-      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 15:35:50 GMT",
+      "title": "First Steps on a New Server",
+      "description": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 16 # Comments: 2",
+      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "published": "Sun, 13 Dec 2026 14:28:14 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Has anyone written a complex software system with Claude?",
+      "description": "has anyone written a complex software system with Claude? does it work? how do you know the output is correct? Claude has (in my opinion) fallen off a cliff since that IPO - the hallucinations are becoming endemic and catastrophic - the only ai danger is its sheer incompetence and inability to do anything correctly Comments URL: https://news.ycombinator.com/item?id=50876719 Points: 5 # Comments: 0",
+      "link": "https://news.ycombinator.com/item?id=50876719",
+      "published": "Sun, 13 Dec 2026 14:22:07 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "description": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 9 # Comments: 0",
+      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "published": "Sun, 13 Dec 2026 14:14:38 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Ask HN: Best Podcasts of 2026?",
+      "description": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 16 # Comments: 28",
+      "link": "https://news.ycombinator.com/item?id=50876124",
+      "published": "Sun, 13 Dec 2026 13:22:22 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+      "description": "Article URL: https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/ Comments URL: https://news.ycombinator.com/item?id=50875995 Points: 250 # Comments: 172",
+      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "published": "Sun, 13 Dec 2026 13:10:05 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Apple's password reset is offline with error 503",
+      "description": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 66 # Comments: 22",
+      "link": "https://iforgot.apple.com/",
+      "published": "Sun, 13 Dec 2026 12:37:27 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "description": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 11:33:40 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "Where We Live, and Where We Don't",
-      "description": "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 12 # Comments: 1",
-      "link": "https://wherewelive.bogachev.fr/",
-      "published": "Sat, 12 Dec 2026 15:10:30 +0000",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "description": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 68 # Comments: 38",
+      "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "published": "Sun, 13 Dec 2026 11:30:43 +0000",
       "source": "Hacker News",
       "category": "Internet Discoveries"
     },
     {
-      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-      "description": "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 5 # Comments: 4",
-      "link": "https://github.com/dadanobel/ptolemy",
-      "published": "Sat, 12 Dec 2026 14:46:13 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 14:21:38 GMT",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "description": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 10:38:08 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "What are your favorite niche books?",
-      "description": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is overlooked and extremely interesting. Comments URL: https://news.ycombinator.com/item?id=50865757 Points: 24 # Comments: 19",
-      "link": "https://news.ycombinator.com/item?id=50865757",
-      "published": "Sat, 12 Dec 2026 14:19:14 +0000",
+      "title": "Disappearing White Christmas",
+      "description": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 150 # Comments: 79",
+      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "published": "Sun, 13 Dec 2026 10:33:27 +0000",
       "source": "Hacker News",
       "category": "Internet Discoveries"
     },
     {
-      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-      "description": "Article URL: https://github.com/Azzurriii/egron Comments URL: https://news.ycombinator.com/item?id=50865651 Points: 15 # Comments: 5",
-      "link": "https://github.com/Azzurriii/egron",
-      "published": "Sat, 12 Dec 2026 14:06:24 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "description": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 13:56:31 GMT",
+      "title": "What we know about the deadly Serbia factory blast",
+      "description": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 06:34:05 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 12:44:39 GMT",
+      "title": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation",
+      "description": "Monaga Iwazu draws manga launching on December 25",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+      "published": "Sun, 13 Dec 2026 06:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Palace warning over Andrew bankers' North Korea links",
+      "description": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 06:01:25 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "description": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "published": "Sun, 13 Dec 2026 05:05:00 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "A Girl & Her Guard Dog Manga Resumes on January 13",
+      "description": "Manga went on hiatus in December 2023",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
+      "published": "Sun, 13 Dec 2026 04:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "description": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+      "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 04:13:21 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "Which UK city leaves you with the most money after rent?",
-      "description": "Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026 Comments URL: https://news.ycombinator.com/item?id=50865159 Points: 35 # Comments: 31",
-      "link": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
-      "published": "Sat, 12 Dec 2026 12:44:34 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "description": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 03:36:30 GMT",
+      "source": "BBC World",
+      "category": "World"
     },
     {
-      "title": "What the Old Internet Was and Why It Was Better",
-      "description": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 83 # Comments: 76",
-      "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
-      "published": "Sat, 12 Dec 2026 11:29:24 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 02:25:54 GMT",
+      "source": "BBC World",
+      "category": "World"
     },
     {
-      "title": "Majority of proposed data centres in Texas do not have customers",
-      "description": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 73 # Comments: 33",
-      "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
-      "published": "Sat, 12 Dec 2026 11:27:47 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
+      "title": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
+      "description": "Asaka performs ending theme",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
+      "published": "Sun, 13 Dec 2026 01:39:41 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "How to keep your parcels safe from thieves ahead of Christmas",
+      "description": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 01:30:35 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video",
+      "description": "Ending theme song artist, new visual also revealed",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
+      "published": "Sun, 13 Dec 2026 01:04:59 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+      "description": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+      "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 00:27:57 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 00:13:23 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "description": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+      "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 00:03:30 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 22:59:55 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "description": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+      "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "published": "Sat, 12 Dec 2026 22:10:44 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Avocado House Imprint Licenses Caring for a Corpse, Laplace's Movement, 2 More Novels",
+      "description": "Also announced: Love unto Sickness , Tenancy Requirement: Befriend What Resides Next Door",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-12/avocado-house-imprint-licenses-caring-for-a-corpse-laplace-movement-2-more-novels/.244727",
+      "published": "Sat, 12 Dec 2026 22:04:25 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published": "Sat, 12 Dec 2026 20:50:56 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall",
+      "description": "Initial print run canceled following concerns around translation",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-12/titan-manga-replaces-its-initial-five-star-stories-run-with-retranslated-edition-next-fall/.244726",
+      "published": "Sat, 12 Dec 2026 20:20:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "description": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "published": "Sat, 12 Dec 2026 20:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "description": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "published": "Sat, 12 Dec 2026 18:06:17 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "published": "Sat, 12 Dec 2026 18:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "description": "OpenAI reportedly missed most of its revenue targets in November.",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published": "Sat, 12 Dec 2026 17:27:55 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "The best apps for tracking your reading and discovering new books",
+      "description": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+      "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+      "published": "Sat, 12 Dec 2026 16:35:55 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "description": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+      "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+      "published": "Sat, 12 Dec 2026 16:12:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
     },
     {
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
       "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 11:14:55 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "description": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 84 # Comments: 47",
-      "link": "https://github.com/plainprince/pwb",
-      "published": "Sat, 12 Dec 2026 10:35:10 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
+      "source": "BBC Technology",
+      "category": "Technology & AI"
     },
     {
       "title": "Girl Meets Rock! Manga Gets TV Anime in July 2027",
       "description": "A-1 Pictures, Psyde Kick Studio produce anime of Kuwahali, Tetsuo Ideuchi's manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
       "published": "Sat, 12 Dec 2026 10:01:00 -0500",
       "source": "Anime News Network",
       "category": "Anime"
     },
     {
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 07:42:08 GMT",
-      "source": "BBC World",
-      "category": "World"
+      "title": "Lego owner set to take over UK theme park giant",
+      "description": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 07:25:38 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
     },
     {
       "title": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
       "description": "Miharu Hanai, Anji Iwata, Kujira, Rikako Aikawa, Ken Narita join cast",
       "link": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
       "published": "Sat, 12 Dec 2026 06:34:05 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 06:02:14 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "2027 Crayon Shin-chan Film's Teaser Reveals Title, Magical World Setting, Summer Debut",
-      "description": "Shinobu Sasaki helms 34th 2D anime feature",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
-      "published": "Sat, 12 Dec 2026 05:33:48 -0500",
       "source": "Anime News Network",
       "category": "Anime"
     },
@@ -179,30 +347,6 @@
       "category": "Science & Discoveries"
     },
     {
-      "title": "The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027",
-      "description": "Visual, recap video unveiled",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
-      "published": "Sat, 12 Dec 2026 04:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "description": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 03:54:14 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Yaiba: Samurai Legend Season 2 Anime Reveals Main Promo Video, Ending Theme Artists",
-      "description": "HoneyWorks meets Pekora Usada performs ending theme for series debuting on January 9",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
-      "published": "Sat, 12 Dec 2026 02:58:10 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
       "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
       "description": "Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.",
       "link": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
@@ -211,27 +355,11 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "description": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "published": "Sat, 12 Dec 2026 00:11:21 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
       "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
       "description": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
       "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 21:49:15 GMT",
       "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "description": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "published": "Fri, 11 Dec 2026 20:57:05 +0000",
-      "source": "TechCrunch",
       "category": "Technology & AI"
     },
     {
@@ -249,30 +377,6 @@
       "published": "Fri, 11 Dec 2026 19:22:28 +0000",
       "source": "NASA",
       "category": "Science & Discoveries"
-    },
-    {
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "description": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-      "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "published": "Fri, 11 Dec 2026 18:35:40 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-      "description": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-      "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-      "published": "Fri, 11 Dec 2026 17:45:13 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "North American Anime, Manga Releases, December 6-12",
-      "description": "Hero Without a Class: Who Even Needs Skills?!, Campfire Cooking in Another World with My Absurd Skill Season 2 anime; Break Blade, Yakuza vs. Cat manga ship",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
-      "published": "Fri, 11 Dec 2026 17:30:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
     },
     {
       "title": "Basic Object Motion",
@@ -315,35 +419,11 @@
       "category": "Science & Discoveries"
     },
     {
-      "title": "Aircraft Translations",
-      "description": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-      "published": "Fri, 11 Dec 2026 17:03:11 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
       "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
       "description": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
       "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 16:21:44 GMT",
       "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "description": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "published": "Fri, 11 Dec 2026 16:10:27 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "published": "Fri, 11 Dec 2026 16:05:06 +0000",
-      "source": "TechCrunch",
       "category": "Technology & AI"
     },
     {
@@ -355,44 +435,12 @@
       "category": "Technology & AI"
     },
     {
-      "title": "Jensen Huang had another bad day in Congress",
-      "description": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "published": "Fri, 11 Dec 2026 15:59:27 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9",
-      "description": "Film opens in N. America on January 16-19",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
-      "published": "Fri, 11 Dec 2026 15:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast",
-      "description": "Abby Trott, Emi Lo, Caleb Yen, more star in film opening in U.S., Canada on January 29",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
-      "published": "Fri, 11 Dec 2026 14:15:53 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
       "description": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
       "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 13:53:36 GMT",
       "source": "BBC Technology",
       "category": "Technology & AI"
-    },
-    {
-      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "description": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-      "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 13:47:05 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
     },
     {
       "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
@@ -409,14 +457,6 @@
       "published": "Fri, 11 Dec 2026 10:07:51 GMT",
       "source": "BBC Business",
       "category": "Business & Startups"
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "description": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "published": "Fri, 11 Dec 2026 07:41:20 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
     },
     {
       "title": "Who is Time Person of The Year Dario Amodei?",
@@ -457,22 +497,6 @@
       "published": "Fri, 11 Dec 2026 00:18:04 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
-    },
-    {
-      "title": "Why packaging is becoming collectable",
-      "description": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 00:02:31 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
-      "description": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 00:01:36 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
     }
   ]
 }
