@@ -1,5 +1,5 @@
 {
-  "edition_created": "2026-12-19T06:48:03.895539+00:00",
+  "edition_created": "2026-12-20T06:55:34.893418+00:00",
   "total_stories": 62,
   "articles": [
     {
@@ -25,22 +25,6 @@
       "published": "Tue, 15 Dec 2026 10:02:22 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
-    },
-    {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 23:22:33 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "description": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 14:03:48 GMT",
-      "source": "BBC Technology",
-      "category": "Technology & AI"
     },
     {
       "title": "Flu warning ahead of Christmas parties",
@@ -123,28 +107,212 @@
       "category": "Health & Wellness"
     },
     {
+      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 05:48:41 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 05:26:43 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "What If Friday Night Was Anthropic's Move 37?",
+      "description": "Article URL: https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy Comments URL: https://news.ycombinator.com/item?id=50973739 Points: 3 # Comments: 0",
+      "link": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
+      "published": "Sun, 20 Dec 2026 05:22:42 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "description": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "published": "Sun, 20 Dec 2026 05:05:00 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 04:15:07 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "description": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 36 # Comments: 2",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "published": "Sun, 20 Dec 2026 03:36:13 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "description": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 219 # Comments: 96",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "published": "Sun, 20 Dec 2026 02:44:21 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "description": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 45 # Comments: 5",
+      "link": "https://github.com/gianklug/esp-dect",
+      "published": "Sun, 20 Dec 2026 02:43:03 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "description": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 237 # Comments: 43",
+      "link": "https://www.daniellitt.com/research-preview/",
+      "published": "Sun, 20 Dec 2026 02:16:33 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 02:00:53 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "description": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 195 # Comments: 152",
+      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "published": "Sun, 20 Dec 2026 00:59:15 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:40:33 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 23:05:29 GMT",
+      "source": "BBC Technology",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "description": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 653 # Comments: 296",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "published": "Sat, 19 Dec 2026 22:47:07 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "SSHush – a policy-aware SSH agent",
+      "description": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 60 # Comments: 19",
+      "link": "https://sshu.sh/",
+      "published": "Sat, 19 Dec 2026 22:27:57 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "description": "NYC passed a separate ban on December 12.",
+      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "published": "Sat, 19 Dec 2026 21:26:42 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "Sat, 19 Dec 2026 20:43:28 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 19:12:38 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 19:07:20 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "published": "Sat, 19 Dec 2026 18:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "published": "Sat, 19 Dec 2026 17:23:18 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 15:59:59 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+      "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+      "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 10:21:20 GMT",
+      "source": "BBC Health",
+      "category": "Health & Wellness"
+    },
+    {
       "title": "'My vape is always in my hand'",
       "description": "Charley took up vaping four years ago, in an effort to stop smoking in social situations. Now she says she's addicted to her vape.",
       "link": "https://www.bbc.co.uk/news/videos/crwy445pv089o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 06:26:25 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
-    },
-    {
-      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
-      "description": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 20 # Comments: 3",
-      "link": "https://opendingo.com/research/2026-11-popular-websites",
-      "published": "Sat, 19 Dec 2026 05:17:10 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 05:13:33 GMT",
-      "source": "BBC World",
-      "category": "World"
     },
     {
       "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -155,52 +323,12 @@
       "category": "Science & Discoveries"
     },
     {
-      "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
-      "description": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
-      "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 04:28:08 GMT",
-      "source": "BBC Health",
-      "category": "Health & Wellness"
-    },
-    {
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 03:33:24 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "description": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 14 # Comments: 1",
-      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "published": "Sat, 19 Dec 2026 03:32:27 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
       "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
       "description": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
       "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
       "published": "Sat, 19 Dec 2026 03:21:02 +0000",
       "source": "NASA",
       "category": "Science & Discoveries"
-    },
-    {
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 03:10:23 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Ask HN: How can one help improve open models?",
-      "description": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 147 # Comments: 41",
-      "link": "https://news.ycombinator.com/item?id=50960937",
-      "published": "Sat, 19 Dec 2026 03:07:18 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
     },
     {
       "title": "Cybersecurity leaders are not alright",
@@ -211,60 +339,12 @@
       "category": "Technology & AI"
     },
     {
-      "title": "Expanding our safeguards on AI research",
-      "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 378 # Comments: 351",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "published": "Sat, 19 Dec 2026 01:45:19 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "description": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 158 # Comments: 86",
-      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "published": "Sat, 19 Dec 2026 01:31:44 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Muse Video 2",
-      "description": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 90 # Comments: 68",
-      "link": "https://dev.meta.ai/models/muse-video",
-      "published": "Sat, 19 Dec 2026 01:23:13 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
       "title": "What Colossal didn’t say about its dire wolves",
       "description": "The dire wolf story is coming apart.",
       "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
       "published": "Sat, 19 Dec 2026 01:10:18 +0000",
       "source": "TechCrunch",
       "category": "Technology & AI"
-    },
-    {
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:33:50 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:12:39 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 23:54:54 GMT",
-      "source": "BBC World",
-      "category": "World"
     },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -283,76 +363,12 @@
       "category": "Science & Discoveries"
     },
     {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "description": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 412 # Comments: 95",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "published": "Fri, 18 Dec 2026 23:17:24 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "description": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 74 # Comments: 2",
-      "link": "https://arxiv.org/abs/2612.28930",
-      "published": "Fri, 18 Dec 2026 22:32:29 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "description": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-      "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-      "published": "Fri, 18 Dec 2026 22:30:13 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "published": "Fri, 18 Dec 2026 22:19:44 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 21:18:24 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "published": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
       "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
       "description": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
       "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
       "published": "Fri, 18 Dec 2026 20:21:49 +0000",
       "source": "NASA",
       "category": "Science & Discoveries"
-    },
-    {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 19:55:02 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "description": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "published": "Fri, 18 Dec 2026 19:29:10 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
     },
     {
       "title": "NASA Takes Quantum Communications to Skies",
@@ -379,14 +395,6 @@
       "category": "Science & Discoveries"
     },
     {
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "description": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-      "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "published": "Fri, 18 Dec 2026 17:04:15 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
       "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
       "description": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
       "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
@@ -401,14 +409,6 @@
       "published": "Fri, 18 Dec 2026 16:25:48 GMT",
       "source": "BBC Technology",
       "category": "Technology & AI"
-    },
-    {
-      "title": "EIC: Earth Science Technology Office",
-      "description": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
-      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
     },
     {
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
