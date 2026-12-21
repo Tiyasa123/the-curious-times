@@ -1,5 +1,5 @@
 {
-  "edition_created": "2026-12-20T06:55:34.893418+00:00",
+  "edition_created": "2026-12-21T07:42:46.385529+00:00",
   "total_stories": 62,
   "articles": [
     {
@@ -15,14 +15,6 @@
       "description": "Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.",
       "link": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 11:00:43 GMT",
-      "source": "BBC Health",
-      "category": "Health & Wellness"
-    },
-    {
-      "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-      "description": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
-      "link": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 10:02:22 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
     },
@@ -107,28 +99,76 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "Dozens injured as Israel anti-government protests turn violent",
-      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 05:48:41 GMT",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "description": "\"If it replaces human creativity, then there's a problem.\"",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "published": "Sun, 20 Dec 2026 21:48:42 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 21:06:14 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 05:26:43 GMT",
-      "source": "BBC World",
-      "category": "World"
+      "title": "US Senate passes new chip export controls",
+      "description": "The House could take up the bill on Monday.",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published": "Sun, 20 Dec 2026 21:05:06 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
     },
     {
-      "title": "What If Friday Night Was Anthropic's Move 37?",
-      "description": "Article URL: https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy Comments URL: https://news.ycombinator.com/item?id=50973739 Points: 3 # Comments: 0",
-      "link": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
-      "published": "Sun, 20 Dec 2026 05:22:42 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 20:05:13 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "The underrated pleasures of an internet radio",
+      "description": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "published": "Sun, 20 Dec 2026 18:34:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "published": "Sun, 20 Dec 2026 17:26:34 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "published": "Sun, 20 Dec 2026 17:05:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "published": "Sun, 20 Dec 2026 16:10:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 09:37:08 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
     },
     {
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
@@ -137,62 +177,6 @@
       "published": "Sun, 20 Dec 2026 05:05:00 +0000",
       "source": "NASA",
       "category": "Science & Discoveries"
-    },
-    {
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 04:15:07 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "description": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 36 # Comments: 2",
-      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "published": "Sun, 20 Dec 2026 03:36:13 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "description": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 219 # Comments: 96",
-      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "published": "Sun, 20 Dec 2026 02:44:21 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "description": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 45 # Comments: 5",
-      "link": "https://github.com/gianklug/esp-dect",
-      "published": "Sun, 20 Dec 2026 02:43:03 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "description": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 237 # Comments: 43",
-      "link": "https://www.daniellitt.com/research-preview/",
-      "published": "Sun, 20 Dec 2026 02:16:33 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 02:00:53 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "description": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 195 # Comments: 152",
-      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "published": "Sun, 20 Dec 2026 00:59:15 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
     },
     {
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
@@ -211,92 +195,12 @@
       "category": "Technology & AI"
     },
     {
-      "title": "Don't pay Claude API rates",
-      "description": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 653 # Comments: 296",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "published": "Sat, 19 Dec 2026 22:47:07 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "SSHush – a policy-aware SSH agent",
-      "description": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 60 # Comments: 19",
-      "link": "https://sshu.sh/",
-      "published": "Sat, 19 Dec 2026 22:27:57 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
       "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
       "description": "NYC passed a separate ban on December 12.",
       "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
       "published": "Sat, 19 Dec 2026 21:26:42 +0000",
       "source": "TechCrunch",
       "category": "Technology & AI"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "published": "Sat, 19 Dec 2026 20:43:28 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 19:12:38 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 19:07:20 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-      "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-      "published": "Sat, 19 Dec 2026 18:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "The best gadgets to make traveling easier this holiday season",
-      "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-      "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-      "published": "Sat, 19 Dec 2026 17:23:18 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 17:22:40 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 15:59:59 GMT",
-      "source": "BBC World",
-      "category": "World"
     },
     {
       "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
@@ -331,28 +235,164 @@
       "category": "Science & Discoveries"
     },
     {
-      "title": "Cybersecurity leaders are not alright",
-      "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "published": "Sat, 19 Dec 2026 02:45:00 +0000",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 07:25:04 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 06:32:34 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+      "description": "Article URL: https://mitncpulse.dev/ Comments URL: https://news.ycombinator.com/item?id=50986383 Points: 90 # Comments: 46",
+      "link": "https://mitncpulse.dev/",
+      "published": "Mon, 21 Dec 2026 05:59:45 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "China detains 60 people in diseased pork scandal",
+      "description": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 05:06:46 GMT",
+      "source": "BBC Health",
+      "category": "Health & Wellness"
+    },
+    {
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "description": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "published": "Mon, 21 Dec 2026 05:05:00 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "description": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 04:56:57 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 03:20:39 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "description": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 80 # Comments: 61",
+      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "published": "Mon, 21 Dec 2026 03:14:44 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "description": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 220 # Comments: 67",
+      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "published": "Mon, 21 Dec 2026 03:09:08 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 02:48:47 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "MIT IAP 2027",
+      "description": "Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/ Comments URL: https://news.ycombinator.com/item?id=50984568 Points: 37 # Comments: 5",
+      "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "published": "Mon, 21 Dec 2026 02:36:01 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "description": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 02:09:25 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "description": "Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 37 # Comments: 2",
+      "link": "https://words.filippo.io/yubikey-agent-pqc/",
+      "published": "Mon, 21 Dec 2026 01:59:29 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "description": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 242 # Comments: 110",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "published": "Mon, 21 Dec 2026 01:58:31 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "description": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 167 # Comments: 98",
+      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "published": "Mon, 21 Dec 2026 01:45:19 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "description": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 445 # Comments: 87",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "published": "Mon, 21 Dec 2026 01:30:52 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "published": "Mon, 21 Dec 2026 01:00:00 +0000",
       "source": "TechCrunch",
       "category": "Technology & AI"
     },
     {
-      "title": "What Colossal didn’t say about its dire wolves",
-      "description": "The dire wolf story is coming apart.",
-      "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-      "published": "Sat, 19 Dec 2026 01:10:18 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 00:43:14 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
     },
     {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "published": "Fri, 18 Dec 2026 23:43:27 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
+      "title": "We're optimistic about the new Spanish government",
+      "description": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 00:27:51 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 00:12:22 GMT",
+      "source": "BBC World",
+      "category": "World"
     },
     {
       "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
@@ -391,14 +431,6 @@
       "description": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
       "link": "https://www.nasa.gov/image-article/space-station-festivities/",
       "published": "Fri, 18 Dec 2026 17:10:13 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "description": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
-      "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-      "published": "Fri, 18 Dec 2026 16:56:28 +0000",
       "source": "NASA",
       "category": "Science & Discoveries"
     },
@@ -443,22 +475,6 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 08:12:12 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 07:48:21 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
       "title": "Anthropic unveils hundreds of potential biological AI discoveries",
       "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
       "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
@@ -475,28 +491,12 @@
       "category": "Technology & AI"
     },
     {
-      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-      "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 00:42:47 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
       "title": "Amazon versus Walmart – the race for faster delivery",
       "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
       "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 00:02:50 GMT",
       "source": "BBC Technology",
       "category": "Technology & AI"
-    },
-    {
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "description": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 00:01:55 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
     }
   ]
 }
