@@ -1,7 +1,151 @@
 {
-  "edition_created": "2026-12-29T08:43:28.296793+00:00",
-  "total_stories": 63,
+  "edition_created": "2026-12-30T08:22:45.342125+00:00",
+  "total_stories": 60,
   "articles": [
+    {
+      "title": "Surging electricity investment is transforming life in the global south",
+      "description": "Article URL: https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south Comments URL: https://news.ycombinator.com/item?id=51115743 Points: 8 # Comments: 1",
+      "link": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "published": "Wed, 30 Dec 2026 07:44:12 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "description": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 07:34:28 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "description": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+      "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 07:09:20 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "description": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 56 # Comments: 10",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "published": "Wed, 30 Dec 2026 06:35:19 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 05:07:00 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Beating Super Mario Bros. In Under 1 Minute",
+      "description": "Article URL: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/ Comments URL: https://news.ycombinator.com/item?id=51114644 Points: 11 # Comments: 0",
+      "link": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+      "published": "Wed, 30 Dec 2026 05:06:33 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "description": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "published": "Wed, 30 Dec 2026 05:05:00 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Counting Down to 2027: Two",
+      "description": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "published": "Wed, 30 Dec 2026 05:00:00 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "description": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 303 # Comments: 147",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "published": "Wed, 30 Dec 2026 04:39:27 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "France's National Assembly website defaced",
+      "description": "Article URL: https://www.assemblee-nationale.fr/ Comments URL: https://news.ycombinator.com/item?id=51114179 Points: 130 # Comments: 24",
+      "link": "https://www.assemblee-nationale.fr/",
+      "published": "Wed, 30 Dec 2026 04:01:11 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 03:43:45 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 02:28:36 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "description": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 01:40:10 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "Cuba backlash puts distance between US and European allies",
+      "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 01:33:11 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "ChatGPT is not your friend",
+      "description": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 191 # Comments: 204",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "published": "Wed, 30 Dec 2026 01:09:28 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "description": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 01:03:49 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Kou Fumimura's Manga Lover Manga Ends",
+      "description": "Manga about editor, aspiring manga creator launched in April 2025",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
+      "published": "Wed, 30 Dec 2026 00:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
     {
       "title": "The doctor taking on India's healthcare giants to save children",
       "description": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
@@ -11,52 +155,164 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 12:36:17 GMT",
-      "source": "BBC Technology",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "description": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 254 # Comments: 24",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "published": "Tue, 29 Dec 2026 23:33:38 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published": "Tue, 29 Dec 2026 23:23:56 +0000",
+      "source": "TechCrunch",
       "category": "Technology & AI"
     },
     {
-      "title": "Building a joyful and extensive font-testing machine",
-      "description": "Article URL: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/ Comments URL: https://news.ycombinator.com/item?id=51100388 Points: 7 # Comments: 0",
-      "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
-      "published": "Tue, 29 Dec 2026 07:39:35 +0000",
+      "title": "Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends",
+      "description": "3rd, final volume ships digitally on February 27",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
+      "published": "Tue, 29 Dec 2026 23:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Why is everyone making the same game?",
+      "description": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 510 # Comments: 357",
+      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "published": "Tue, 29 Dec 2026 22:09:08 +0000",
       "source": "Hacker News",
       "category": "Internet Discoveries"
     },
     {
-      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
-      "description": "Did Anthropic succeed in their quest to become the most hated company in the tech community? Microsoft, Oracle, Tesla, Google got their fair share of hate and protests. But judging by the online outrage and backlash against Anthropic not just on HN but all over the Internet, it seems we have a new champion of wrong doing. Anthropic justified its existence by fighting against the evil things OpenAI was doing, but they pushed evil to a new level. Also, they seem to not care if users, scientists, r",
-      "link": "https://news.ycombinator.com/item?id=51100230",
-      "published": "Tue, 29 Dec 2026 07:17:37 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
+      "title": "Takuma Morishige's Ō ga Neko ni Natta Manga Ends",
+      "description": "My Neighbor Seki creator's fantasy manga launched in February 2025",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234",
+      "published": "Tue, 29 Dec 2026 22:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
     },
     {
-      "title": "rm -rf /usr (2011)",
-      "description": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 64 # Comments: 12",
-      "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "published": "Tue, 29 Dec 2026 05:28:12 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
-      "description": "Article URL: https://github.com/JacksonDam/32Silicon Comments URL: https://news.ycombinator.com/item?id=51099304 Points: 14 # Comments: 1",
-      "link": "https://github.com/JacksonDam/32Silicon",
-      "published": "Tue, 29 Dec 2026 05:21:30 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "description": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 05:11:42 GMT",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 21:34:32 GMT",
       "source": "BBC World",
       "category": "World"
+    },
+    {
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "description": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
+      "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "published": "Tue, 29 Dec 2026 21:05:59 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
+      "description": "Final volume ships on February 26",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
+      "published": "Tue, 29 Dec 2026 21:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Before You Go Extinct Manga Duo Launch New Manga",
+      "description": "Tomodachi ga Zombie ni Natta debuted on December 24",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
+      "published": "Tue, 29 Dec 2026 20:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "description": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "published": "Tue, 29 Dec 2026 19:44:30 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Let Me Listen to Your Heartbeat Manga Ends",
+      "description": "Final volume ships on February 22",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269",
+      "published": "Tue, 29 Dec 2026 19:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
+      "description": "Kuroba Jin ni wa Koishinai? debuts on February 3",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
+      "published": "Tue, 29 Dec 2026 18:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Gundam Wing 0.5 Point Half Preventer-7 Manga Ends",
+      "description": "Manga gets epilogue chapter in February",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
+      "published": "Tue, 29 Dec 2026 17:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "description": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 16:18:28 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "description": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "published": "Tue, 29 Dec 2026 16:17:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "published": "Tue, 29 Dec 2026 16:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "description": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
+      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "published": "Tue, 29 Dec 2026 15:23:02 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
     },
     {
       "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -75,22 +331,6 @@
       "category": "Science & Discoveries"
     },
     {
-      "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "description": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 305 # Comments: 147",
-      "link": "https://emeraldbook.org/news/dec-2526-2/",
-      "published": "Tue, 29 Dec 2026 04:13:21 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Gratitude in the Time of Private Equity",
-      "description": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 55 # Comments: 17",
-      "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-      "published": "Tue, 29 Dec 2026 03:48:08 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
       "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
       "description": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
       "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
@@ -99,52 +339,12 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "description": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 41 # Comments: 14",
-      "link": "https://facebookresearch.github.io/DeFormer/",
-      "published": "Tue, 29 Dec 2026 02:34:20 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
       "description": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
       "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 01:44:59 GMT",
       "source": "BBC Technology",
       "category": "Technology & AI"
-    },
-    {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "description": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 01:41:10 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "OpenRouter for Uncensored Models",
-      "description": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 217 # Comments: 94",
-      "link": "https://openuncensored.com",
-      "published": "Tue, 29 Dec 2026 01:30:04 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 00:02:30 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
-      "description": "Series returns on February 4",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
-      "published": "Tue, 29 Dec 2026 00:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
     },
     {
       "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
@@ -187,60 +387,12 @@
       "category": "Business & Startups"
     },
     {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 17:51:10 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 16:09:39 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "Record rush to court before no-fault evictions ended",
-      "description": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 08:03:38 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "description": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "published": "Sun, 27 Dec 2026 05:05:00 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "description": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 18:08:04 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
-    },
-    {
       "title": "At least 14 elderly people killed in retirement home fire in Brazil",
       "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
       "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 12:10:29 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
-    },
-    {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 09:50:53 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
     },
     {
       "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -251,70 +403,6 @@
       "category": "Technology & AI"
     },
     {
-      "title": "The Happiest In The World! Manga Ends in Next Chapter",
-      "description": "Series debuted on January 26",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "published": "Mon, 28 Dec 2026 23:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "published": "Mon, 28 Dec 2026 22:30:28 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Heavenly Delusion Manga Enters Final Arc",
-      "description": "Manga skips 1 issue, returns in February 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
-      "published": "Mon, 28 Dec 2026 22:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video",
-      "description": "News outlet: Video adapting manga's final arc taken down for copyright infringement",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315",
-      "published": "Mon, 28 Dec 2026 21:29:50 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "published": "Mon, 28 Dec 2026 21:27:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "description": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
-      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "published": "Mon, 28 Dec 2026 21:24:37 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "fhána Band to Go on Hiatus After April 2027",
-      "description": "Group to hold final performance on April 7",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/fhana-band-to-go-on-hiatus-after-april-2027/.245316",
-      "published": "Mon, 28 Dec 2026 21:06:32 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
-      "description": "Series debuted on March 26",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
-      "published": "Mon, 28 Dec 2026 21:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
       "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
       "description": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
       "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
@@ -323,92 +411,12 @@
       "category": "Science & Discoveries"
     },
     {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "published": "Mon, 28 Dec 2026 20:33:01 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "description": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 20:03:17 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "6 MechaComic Original Manga Gets Live-Action Shorts on TikTok",
-      "description": "\"Kejime Tsukesasete Moraimasu. Moto Yan Bengoshi Tōya Itsuki\", \"Ore de Amaeru Renshū shite Miru?\" started streaming on Friday",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/6-mechacomic-original-manga-gets-live-action-shorts-on-tiktok/.245261",
-      "published": "Mon, 28 Dec 2026 20:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-      "description": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-      "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-      "published": "Mon, 28 Dec 2026 19:41:10 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "description": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
-      "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "published": "Mon, 28 Dec 2026 19:08:14 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "description": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-      "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 19:00:14 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Hollywood Actor Lance Henriksen Dies at 86",
-      "description": "Aliens , The Terminator films actor, Immortal Grand Prix voice actor died on December 17",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
-      "published": "Mon, 28 Dec 2026 19:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-      "published": "Mon, 28 Dec 2026 16:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
-    {
       "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
       "description": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
       "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
       "published": "Mon, 28 Dec 2026 15:25:51 +0000",
       "source": "NASA",
       "category": "Science & Discoveries"
-    },
-    {
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "description": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
-      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "published": "Mon, 28 Dec 2026 15:13:01 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "published": "Mon, 28 Dec 2026 15:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
     },
     {
       "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
@@ -443,44 +451,12 @@
       "category": "Business & Startups"
     },
     {
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "description": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "published": "Mon, 28 Dec 2026 05:05:00 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Counting Down to 2027: Four",
-      "description": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-      "published": "Mon, 28 Dec 2026 05:01:00 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 28 Dec 2026 03:37:58 GMT",
       "source": "BBC Technology",
       "category": "Technology & AI"
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 03:10:33 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "description": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 01:13:42 GMT",
-      "source": "BBC World",
-      "category": "World"
     },
     {
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
