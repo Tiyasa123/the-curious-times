@@ -1,37 +1,13 @@
 {
-  "edition_created": "2027-01-01T08:48:13.031848+00:00",
-  "total_stories": 62,
+  "edition_created": "2027-01-02T08:13:08.749798+00:00",
+  "total_stories": 63,
   "articles": [
-    {
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "description": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, […]",
-      "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-      "published": "Wed, 30 Dec 2026 20:20:27 +0000",
-      "source": "NASA",
-      "category": "Science & Discoveries"
-    },
-    {
-      "title": "Is Kalshi stacked against the little guy?",
-      "description": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-      "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-      "published": "Wed, 30 Dec 2026 18:49:46 +0000",
-      "source": "TechCrunch",
-      "category": "Technology & AI"
-    },
     {
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "description": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
       "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 30 Dec 2026 18:02:06 GMT",
       "source": "BBC Technology",
-      "category": "Technology & AI"
-    },
-    {
-      "title": "The worst hacks, breaches, and cyberattacks of 2026",
-      "description": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
-      "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-      "published": "Wed, 30 Dec 2026 17:05:00 +0000",
-      "source": "TechCrunch",
       "category": "Technology & AI"
     },
     {
@@ -67,54 +43,6 @@
       "category": "Technology & AI"
     },
     {
-      "title": "In Memoriam",
-      "description": "To those who left us in 2026",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151",
-      "published": "Thu, 31 Dec 2026 23:50:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "description": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT o",
-      "link": "https://news.ycombinator.com/item?id=51139671",
-      "published": "Thu, 31 Dec 2026 22:33:02 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Open Problems in History",
-      "description": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 157 # Comments: 47",
-      "link": "https://historyproblems.com/about",
-      "published": "Thu, 31 Dec 2026 22:28:34 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "LONA Original Anime's 1st 4 Minutes Streamed",
-      "description": "Anime by Wit Studio debuts in April with stream by HIDIVE",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
-      "published": "Thu, 31 Dec 2026 22:01:40 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 21:09:02 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 20:15:31 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
       "title": "AI is coming up with math that even experts find strange",
       "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
       "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -137,14 +65,6 @@
       "published": "Thu, 31 Dec 2026 18:13:23 +0000",
       "source": "TechCrunch",
       "category": "Technology & AI"
-    },
-    {
-      "title": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10",
-      "description": "3 main leads return with Keiichirō Shiraki directing sequel",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365",
-      "published": "Thu, 31 Dec 2026 18:08:29 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
     },
     {
       "title": "What’s Up: January 2027 Skywatching Tips from NASA",
@@ -195,28 +115,12 @@
       "category": "Business & Startups"
     },
     {
-      "title": "Rock Band Unison Square Garden Returns From Hiatus With March Concerts",
-      "description": "Vocalist/guitarist Kosuke Saito, bass guitarist Tomoya Tabuchi perform without drummer Takao Suzuki",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-31/rock-band-unison-square-garden-returns-from-hiatus-with-march-concerts/.245362",
-      "published": "Thu, 31 Dec 2026 11:56:36 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
       "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
       "description": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
       "link": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 10:50:55 GMT",
       "source": "BBC Health",
       "category": "Health & Wellness"
-    },
-    {
-      "title": "'Jack-of-All-Trades, Party of None' Anime's 2nd Season Debuts in July 2027",
-      "description": "Teaser visual, returning staff revealed",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357",
-      "published": "Thu, 31 Dec 2026 10:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
     },
     {
       "title": "Household energy bills forecast to fall in spring - but by just 1%",
@@ -283,6 +187,102 @@
       "category": "Health & Wellness"
     },
     {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 07:48:16 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "description": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 06:53:12 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "description": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 46 # Comments: 16",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "published": "Sat, 02 Jan 2027 05:49:21 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "description": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in […]",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "published": "Sat, 02 Jan 2027 05:05:00 +0000",
+      "source": "NASA",
+      "category": "Science & Discoveries"
+    },
+    {
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "description": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51156396 Points: 36 # Comments: 19",
+      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "published": "Sat, 02 Jan 2027 04:43:15 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "description": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 122 # Comments: 39",
+      "link": "https://ghost.hack.build",
+      "published": "Sat, 02 Jan 2027 04:13:42 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 03:28:53 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "description": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 421 # Comments: 64",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "published": "Sat, 02 Jan 2027 02:42:33 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "description": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 02:33:52 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "description": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 247 # Comments: 143",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "published": "Sat, 02 Jan 2027 01:59:26 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "description": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 204 # Comments: 94",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "published": "Sat, 02 Jan 2027 01:14:47 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
+      "title": "OpenAudible has been discontinued",
+      "description": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 71 # Comments: 35",
+      "link": "https://openaudible.org/",
+      "published": "Sat, 02 Jan 2027 00:52:42 +0000",
+      "source": "Hacker News",
+      "category": "Internet Discoveries"
+    },
+    {
       "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
       "description": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
       "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
@@ -323,52 +323,116 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-      "description": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 07:50:49 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 07:43:07 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "description": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 72 # Comments: 13",
-      "link": "https://github.com/openai/codex/issues/71902",
-      "published": "Fri, 01 Jan 2027 07:21:10 +0000",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "description": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 64 # Comments: 29",
+      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "published": "Fri, 01 Jan 2027 23:40:58 +0000",
       "source": "Hacker News",
       "category": "Internet Discoveries"
     },
     {
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 06:13:43 GMT",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 22:20:53 GMT",
       "source": "BBC World",
       "category": "World"
     },
     {
-      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-      "description": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution. I also made this project ",
-      "link": "https://henrygetz.github.io/PhotoBomb3D/",
-      "published": "Fri, 01 Jan 2027 06:00:27 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+      "source": "BBC World",
+      "category": "World"
     },
     {
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "description": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 106 # Comments: 23",
-      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "published": "Fri, 01 Jan 2027 05:54:22 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "description": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 17:37:50 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "description": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "published": "Fri, 01 Jan 2027 17:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology & AI"
+    },
+    {
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "description": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 15:21:46 GMT",
+      "source": "BBC World",
+      "category": "World"
+    },
+    {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "description": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 10:43:50 GMT",
+      "source": "BBC Business",
+      "category": "Business & Startups"
+    },
+    {
+      "title": "Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons",
+      "description": "Portraits of Delusion , Born Guilty , A Man's Man will stream on Disney+, Hulu in U.S.",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356",
+      "published": "Fri, 01 Jan 2027 10:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Currency Reform Webtoon Gets Live-Action Series",
+      "description": "Story follows man whose life falls apart over small sum of money",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/currency-reform-webtoon-gets-live-action-series/.245355",
+      "published": "Fri, 01 Jan 2027 09:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
+      "description": "The official website for the television anime of Afro's Laid-Back Camp manga updated the main visual for the anime's fourth season on Friday. The visual...",
+      "link": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
+      "published": "Fri, 01 Jan 2027 08:29:56 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Kakao Ent. to Spin Off Webtoon & Web Novel Business, Sell It to Kakao piccoma",
+      "description": "New company is tentatively named KakaoPage",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/kakao-ent-to-spin-off-webtoon-and-web-novel-business-sell-it-to-kakao-piccoma/.245221",
+      "published": "Fri, 01 Jan 2027 08:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development",
+      "description": "Game titled Gotōbun no Hanayome: Quintet Memorial is in development",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
+      "published": "Fri, 01 Jan 2027 07:19:36 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
+    },
+    {
+      "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Anime's Part 2 Airs in July 2027",
+      "description": "Teaser visual revealed",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375",
+      "published": "Fri, 01 Jan 2027 06:48:49 -0500",
+      "source": "Anime News Network",
+      "category": "Anime"
     },
     {
       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
@@ -387,20 +451,12 @@
       "category": "Science & Discoveries"
     },
     {
-      "title": "The Joy of Kintsugi",
-      "description": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 56 # Comments: 11",
-      "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-      "published": "Fri, 01 Jan 2027 04:28:53 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 01 Jan 2027 04:10:27 GMT",
-      "source": "BBC World",
-      "category": "World"
+      "source": "BBC Business",
+      "category": "Business & Startups"
     },
     {
       "title": "Japan's Video Game Rankings, December 14-20",
@@ -419,14 +475,6 @@
       "category": "Science & Discoveries"
     },
     {
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 02:52:11 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
       "title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
       "description": "Chiikawa the Movie drops to #10",
       "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
@@ -443,52 +491,12 @@
       "category": "Health & Wellness"
     },
     {
-      "title": "Comiket 109 Draws 410,000 Attendees Across 3 Days",
-      "description": "Event ran for 3 days from Tuesday to Thursday",
-      "link": "https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367",
-      "published": "Fri, 01 Jan 2027 01:35:39 -0500",
-      "source": "Anime News Network",
-      "category": "Anime"
-    },
-    {
-      "title": "Keeping SSH keys off my laptop",
-      "description": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 99 # Comments: 30",
-      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "published": "Fri, 01 Jan 2027 01:13:03 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 01:08:55 GMT",
-      "source": "BBC World",
-      "category": "World"
-    },
-    {
-      "title": "The $25B Eigenvector (2006) [pdf]",
-      "description": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 90 # Comments: 32",
-      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "published": "Fri, 01 Jan 2027 00:33:49 +0000",
-      "source": "Hacker News",
-      "category": "Internet Discoveries"
-    },
-    {
       "title": "The government squeezes in one more startup stake before 2027",
       "description": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
       "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
       "published": "Fri, 01 Jan 2027 00:27:13 +0000",
       "source": "TechCrunch",
       "category": "Technology & AI"
-    },
-    {
-      "title": "Energy bills rise for millions as new price cap kicks in",
-      "description": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 00:03:35 GMT",
-      "source": "BBC Business",
-      "category": "Business & Startups"
     },
     {
       "title": "Lifelong smoking ban for under-18s starts in UK",
